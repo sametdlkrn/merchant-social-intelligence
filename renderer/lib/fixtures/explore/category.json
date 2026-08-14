@@ -1,0 +1,5393 @@
+{
+  "renderer_contract_version": "1.1",
+  "view_mode": "EXPLORE",
+  "graph_id": "explore:category:apparel",
+  "scope": {
+    "type": "category",
+    "id": "apparel",
+    "label": "Apparel"
+  },
+  "nodes": [
+    {
+      "id": "pattern:media_rich_product_page",
+      "label": "Media-Rich Product Page",
+      "source": "PatternDiscovery",
+      "semantic_type": "PATTERN",
+      "confidence": 0.85,
+      "cluster_id": "PATTERN",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": null,
+      "render": {
+        "group": "PATTERN",
+        "importance": 92,
+        "emphasis": "high",
+        "compact_label": "Media-Rich Product Page",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "pattern:trust_gap",
+      "label": "Trust Gap",
+      "source": "PatternDiscovery",
+      "semantic_type": "WEAKNESS",
+      "confidence": 0.85,
+      "cluster_id": "PATTERN",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": null,
+      "render": {
+        "group": "WEAKNESS",
+        "importance": 92,
+        "emphasis": "high",
+        "compact_label": "Trust Gap",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "pattern:faq_benefits_media_combo",
+      "label": "FAQ + Benefits + Media Combo",
+      "source": "PatternDiscovery",
+      "semantic_type": "PATTERN",
+      "confidence": 0.85,
+      "cluster_id": "PATTERN",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": null,
+      "render": {
+        "group": "PATTERN",
+        "importance": 92,
+        "emphasis": "high",
+        "compact_label": "FAQ + Benefits + Media …",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "store:soulfireclothing.com",
+      "label": "soulfireclothing.com",
+      "source": "StoreRadar",
+      "semantic_type": "CONTEXT",
+      "confidence": 1.0,
+      "cluster_id": "MERCHANT:soulfireclothing.com",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "STORE",
+        "importance": 70,
+        "emphasis": "normal",
+        "compact_label": "soulfireclothing.com",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:soulfireclothing.com:0",
+      "label": "Signal A — soulfireclothing.com",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:soulfireclothing.com",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 45,
+        "emphasis": "normal",
+        "compact_label": "Signal A — soulfireclot…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:soulfireclothing.com:1",
+      "label": "Signal B — soulfireclothing.com",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:soulfireclothing.com",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 42,
+        "emphasis": "normal",
+        "compact_label": "Signal B — soulfireclot…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:soulfireclothing.com:2",
+      "label": "Signal C — soulfireclothing.com",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:soulfireclothing.com",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 38,
+        "emphasis": "low",
+        "compact_label": "Signal C — soulfireclot…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:soulfireclothing.com:3",
+      "label": "Diagnosis — soulfireclothing.com",
+      "source": "StoreDoctor",
+      "semantic_type": "STRENGTH",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:soulfireclothing.com",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "STRENGTH",
+        "importance": 60,
+        "emphasis": "normal",
+        "compact_label": "Diagnosis — soulfireclo…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:soulfireclothing.com:4",
+      "label": "Risk — soulfireclothing.com",
+      "source": "StoreDoctor",
+      "semantic_type": "RISK",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:soulfireclothing.com",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "RISK",
+        "importance": 30,
+        "emphasis": "low",
+        "compact_label": "Risk — soulfireclothing…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:soulfireclothing.com:5",
+      "label": "Opportunity — soulfireclothing.com",
+      "source": "StoreDoctor",
+      "semantic_type": "OPPORTUNITY",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:soulfireclothing.com",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "OPPORTUNITY",
+        "importance": 32,
+        "emphasis": "low",
+        "compact_label": "Opportunity — soulfirec…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:soulfireclothing.com:6",
+      "label": "Recommendation — soulfireclothing.com",
+      "source": "StoreDoctor",
+      "semantic_type": "RECOMMENDATION",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:soulfireclothing.com",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "RECOMMENDATION",
+        "importance": 28,
+        "emphasis": "low",
+        "compact_label": "Recommendation — soulfi…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:soulfireclothing.com:7",
+      "label": "Extra Signal D — soulfireclothing.com",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:soulfireclothing.com",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 34,
+        "emphasis": "low",
+        "compact_label": "Extra Signal D — soulfi…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:soulfireclothing.com:8",
+      "label": "Extra Signal E — soulfireclothing.com",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:soulfireclothing.com",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 33,
+        "emphasis": "low",
+        "compact_label": "Extra Signal E — soulfi…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "store:cgawatches.com",
+      "label": "cgawatches.com",
+      "source": "StoreRadar",
+      "semantic_type": "CONTEXT",
+      "confidence": 1.0,
+      "cluster_id": "MERCHANT:cgawatches.com",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "cgawatches.com",
+      "render": {
+        "group": "STORE",
+        "importance": 70,
+        "emphasis": "normal",
+        "compact_label": "cgawatches.com",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:cgawatches.com:0",
+      "label": "Signal A — cgawatches.com",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:cgawatches.com",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "cgawatches.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 45,
+        "emphasis": "normal",
+        "compact_label": "Signal A — cgawatches.c…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:cgawatches.com:1",
+      "label": "Signal B — cgawatches.com",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:cgawatches.com",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "cgawatches.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 42,
+        "emphasis": "normal",
+        "compact_label": "Signal B — cgawatches.c…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:cgawatches.com:2",
+      "label": "Signal C — cgawatches.com",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:cgawatches.com",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "cgawatches.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 38,
+        "emphasis": "low",
+        "compact_label": "Signal C — cgawatches.c…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:cgawatches.com:3",
+      "label": "Diagnosis — cgawatches.com",
+      "source": "StoreDoctor",
+      "semantic_type": "STRENGTH",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:cgawatches.com",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "cgawatches.com",
+      "render": {
+        "group": "STRENGTH",
+        "importance": 60,
+        "emphasis": "normal",
+        "compact_label": "Diagnosis — cgawatches.…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:cgawatches.com:4",
+      "label": "Risk — cgawatches.com",
+      "source": "StoreDoctor",
+      "semantic_type": "RISK",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:cgawatches.com",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "cgawatches.com",
+      "render": {
+        "group": "RISK",
+        "importance": 30,
+        "emphasis": "low",
+        "compact_label": "Risk — cgawatches.com",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:cgawatches.com:5",
+      "label": "Opportunity — cgawatches.com",
+      "source": "StoreDoctor",
+      "semantic_type": "OPPORTUNITY",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:cgawatches.com",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "cgawatches.com",
+      "render": {
+        "group": "OPPORTUNITY",
+        "importance": 32,
+        "emphasis": "low",
+        "compact_label": "Opportunity — cgawatche…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:cgawatches.com:6",
+      "label": "Recommendation — cgawatches.com",
+      "source": "StoreDoctor",
+      "semantic_type": "RECOMMENDATION",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:cgawatches.com",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "cgawatches.com",
+      "render": {
+        "group": "RECOMMENDATION",
+        "importance": 28,
+        "emphasis": "low",
+        "compact_label": "Recommendation — cgawat…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:cgawatches.com:7",
+      "label": "Extra Signal D — cgawatches.com",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:cgawatches.com",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "cgawatches.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 34,
+        "emphasis": "low",
+        "compact_label": "Extra Signal D — cgawat…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:cgawatches.com:8",
+      "label": "Extra Signal E — cgawatches.com",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:cgawatches.com",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "cgawatches.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 33,
+        "emphasis": "low",
+        "compact_label": "Extra Signal E — cgawat…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "store:bettymaewrote.com",
+      "label": "bettymaewrote.com",
+      "source": "StoreRadar",
+      "semantic_type": "CONTEXT",
+      "confidence": 1.0,
+      "cluster_id": "MERCHANT:bettymaewrote.com",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "bettymaewrote.com",
+      "render": {
+        "group": "STORE",
+        "importance": 70,
+        "emphasis": "normal",
+        "compact_label": "bettymaewrote.com",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:bettymaewrote.com:0",
+      "label": "Signal A — bettymaewrote.com",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:bettymaewrote.com",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "bettymaewrote.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 45,
+        "emphasis": "normal",
+        "compact_label": "Signal A — bettymaewrot…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:bettymaewrote.com:1",
+      "label": "Signal B — bettymaewrote.com",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:bettymaewrote.com",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "bettymaewrote.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 42,
+        "emphasis": "normal",
+        "compact_label": "Signal B — bettymaewrot…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:bettymaewrote.com:2",
+      "label": "Signal C — bettymaewrote.com",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:bettymaewrote.com",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "bettymaewrote.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 38,
+        "emphasis": "low",
+        "compact_label": "Signal C — bettymaewrot…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:bettymaewrote.com:3",
+      "label": "Diagnosis — bettymaewrote.com",
+      "source": "StoreDoctor",
+      "semantic_type": "STRENGTH",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:bettymaewrote.com",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "bettymaewrote.com",
+      "render": {
+        "group": "STRENGTH",
+        "importance": 60,
+        "emphasis": "normal",
+        "compact_label": "Diagnosis — bettymaewro…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:bettymaewrote.com:4",
+      "label": "Risk — bettymaewrote.com",
+      "source": "StoreDoctor",
+      "semantic_type": "RISK",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:bettymaewrote.com",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "bettymaewrote.com",
+      "render": {
+        "group": "RISK",
+        "importance": 30,
+        "emphasis": "low",
+        "compact_label": "Risk — bettymaewrote.com",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:bettymaewrote.com:5",
+      "label": "Opportunity — bettymaewrote.com",
+      "source": "StoreDoctor",
+      "semantic_type": "OPPORTUNITY",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:bettymaewrote.com",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "bettymaewrote.com",
+      "render": {
+        "group": "OPPORTUNITY",
+        "importance": 32,
+        "emphasis": "low",
+        "compact_label": "Opportunity — bettymaew…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:bettymaewrote.com:6",
+      "label": "Recommendation — bettymaewrote.com",
+      "source": "StoreDoctor",
+      "semantic_type": "RECOMMENDATION",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:bettymaewrote.com",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "bettymaewrote.com",
+      "render": {
+        "group": "RECOMMENDATION",
+        "importance": 28,
+        "emphasis": "low",
+        "compact_label": "Recommendation — bettym…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:bettymaewrote.com:7",
+      "label": "Extra Signal D — bettymaewrote.com",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:bettymaewrote.com",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "bettymaewrote.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 34,
+        "emphasis": "low",
+        "compact_label": "Extra Signal D — bettym…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:bettymaewrote.com:8",
+      "label": "Extra Signal E — bettymaewrote.com",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:bettymaewrote.com",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "bettymaewrote.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 33,
+        "emphasis": "low",
+        "compact_label": "Extra Signal E — bettym…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "store:dromedairy.us",
+      "label": "dromedairy.us",
+      "source": "StoreRadar",
+      "semantic_type": "CONTEXT",
+      "confidence": 1.0,
+      "cluster_id": "MERCHANT:dromedairy.us",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "dromedairy.us",
+      "render": {
+        "group": "STORE",
+        "importance": 70,
+        "emphasis": "normal",
+        "compact_label": "dromedairy.us",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:dromedairy.us:0",
+      "label": "Signal A — dromedairy.us",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:dromedairy.us",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "dromedairy.us",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 45,
+        "emphasis": "normal",
+        "compact_label": "Signal A — dromedairy.us",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:dromedairy.us:1",
+      "label": "Signal B — dromedairy.us",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:dromedairy.us",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "dromedairy.us",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 42,
+        "emphasis": "normal",
+        "compact_label": "Signal B — dromedairy.us",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:dromedairy.us:2",
+      "label": "Signal C — dromedairy.us",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:dromedairy.us",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "dromedairy.us",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 38,
+        "emphasis": "low",
+        "compact_label": "Signal C — dromedairy.us",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:dromedairy.us:3",
+      "label": "Diagnosis — dromedairy.us",
+      "source": "StoreDoctor",
+      "semantic_type": "WEAKNESS",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:dromedairy.us",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "dromedairy.us",
+      "render": {
+        "group": "WEAKNESS",
+        "importance": 60,
+        "emphasis": "normal",
+        "compact_label": "Diagnosis — dromedairy.…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:dromedairy.us:4",
+      "label": "Risk — dromedairy.us",
+      "source": "StoreDoctor",
+      "semantic_type": "RISK",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:dromedairy.us",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "dromedairy.us",
+      "render": {
+        "group": "RISK",
+        "importance": 30,
+        "emphasis": "low",
+        "compact_label": "Risk — dromedairy.us",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:dromedairy.us:5",
+      "label": "Opportunity — dromedairy.us",
+      "source": "StoreDoctor",
+      "semantic_type": "OPPORTUNITY",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:dromedairy.us",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "dromedairy.us",
+      "render": {
+        "group": "OPPORTUNITY",
+        "importance": 32,
+        "emphasis": "low",
+        "compact_label": "Opportunity — dromedair…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:dromedairy.us:6",
+      "label": "Recommendation — dromedairy.us",
+      "source": "StoreDoctor",
+      "semantic_type": "RECOMMENDATION",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:dromedairy.us",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "dromedairy.us",
+      "render": {
+        "group": "RECOMMENDATION",
+        "importance": 28,
+        "emphasis": "low",
+        "compact_label": "Recommendation — dromed…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:dromedairy.us:7",
+      "label": "Extra Signal D — dromedairy.us",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:dromedairy.us",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "dromedairy.us",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 34,
+        "emphasis": "low",
+        "compact_label": "Extra Signal D — dromed…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:dromedairy.us:8",
+      "label": "Extra Signal E — dromedairy.us",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:dromedairy.us",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "dromedairy.us",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 33,
+        "emphasis": "low",
+        "compact_label": "Extra Signal E — dromed…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "store:cozycandles.de",
+      "label": "cozycandles.de",
+      "source": "StoreRadar",
+      "semantic_type": "CONTEXT",
+      "confidence": 1.0,
+      "cluster_id": "MERCHANT:cozycandles.de",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "cozycandles.de",
+      "render": {
+        "group": "STORE",
+        "importance": 70,
+        "emphasis": "normal",
+        "compact_label": "cozycandles.de",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:cozycandles.de:0",
+      "label": "Signal A — cozycandles.de",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:cozycandles.de",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "cozycandles.de",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 45,
+        "emphasis": "normal",
+        "compact_label": "Signal A — cozycandles.…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:cozycandles.de:1",
+      "label": "Signal B — cozycandles.de",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:cozycandles.de",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "cozycandles.de",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 42,
+        "emphasis": "normal",
+        "compact_label": "Signal B — cozycandles.…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:cozycandles.de:2",
+      "label": "Signal C — cozycandles.de",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:cozycandles.de",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "cozycandles.de",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 38,
+        "emphasis": "low",
+        "compact_label": "Signal C — cozycandles.…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:cozycandles.de:3",
+      "label": "Diagnosis — cozycandles.de",
+      "source": "StoreDoctor",
+      "semantic_type": "WEAKNESS",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:cozycandles.de",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "cozycandles.de",
+      "render": {
+        "group": "WEAKNESS",
+        "importance": 60,
+        "emphasis": "normal",
+        "compact_label": "Diagnosis — cozycandles…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:cozycandles.de:4",
+      "label": "Risk — cozycandles.de",
+      "source": "StoreDoctor",
+      "semantic_type": "RISK",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:cozycandles.de",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "cozycandles.de",
+      "render": {
+        "group": "RISK",
+        "importance": 30,
+        "emphasis": "low",
+        "compact_label": "Risk — cozycandles.de",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:cozycandles.de:5",
+      "label": "Opportunity — cozycandles.de",
+      "source": "StoreDoctor",
+      "semantic_type": "OPPORTUNITY",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:cozycandles.de",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "cozycandles.de",
+      "render": {
+        "group": "OPPORTUNITY",
+        "importance": 32,
+        "emphasis": "low",
+        "compact_label": "Opportunity — cozycandl…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:cozycandles.de:6",
+      "label": "Recommendation — cozycandles.de",
+      "source": "StoreDoctor",
+      "semantic_type": "RECOMMENDATION",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:cozycandles.de",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "cozycandles.de",
+      "render": {
+        "group": "RECOMMENDATION",
+        "importance": 28,
+        "emphasis": "low",
+        "compact_label": "Recommendation — cozyca…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:cozycandles.de:7",
+      "label": "Extra Signal D — cozycandles.de",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:cozycandles.de",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "cozycandles.de",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 34,
+        "emphasis": "low",
+        "compact_label": "Extra Signal D — cozyca…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:cozycandles.de:8",
+      "label": "Extra Signal E — cozycandles.de",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:cozycandles.de",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "cozycandles.de",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 33,
+        "emphasis": "low",
+        "compact_label": "Extra Signal E — cozyca…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "store:storefrontnorth.ca",
+      "label": "storefrontnorth.ca",
+      "source": "StoreRadar",
+      "semantic_type": "CONTEXT",
+      "confidence": 1.0,
+      "cluster_id": "MERCHANT:storefrontnorth.ca",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "storefrontnorth.ca",
+      "render": {
+        "group": "STORE",
+        "importance": 70,
+        "emphasis": "normal",
+        "compact_label": "storefrontnorth.ca",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:storefrontnorth.ca:0",
+      "label": "Signal A — storefrontnorth.ca",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:storefrontnorth.ca",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "storefrontnorth.ca",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 45,
+        "emphasis": "normal",
+        "compact_label": "Signal A — storefrontno…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:storefrontnorth.ca:1",
+      "label": "Signal B — storefrontnorth.ca",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:storefrontnorth.ca",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "storefrontnorth.ca",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 42,
+        "emphasis": "normal",
+        "compact_label": "Signal B — storefrontno…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:storefrontnorth.ca:2",
+      "label": "Signal C — storefrontnorth.ca",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:storefrontnorth.ca",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "storefrontnorth.ca",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 38,
+        "emphasis": "low",
+        "compact_label": "Signal C — storefrontno…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:storefrontnorth.ca:3",
+      "label": "Diagnosis — storefrontnorth.ca",
+      "source": "StoreDoctor",
+      "semantic_type": "WEAKNESS",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:storefrontnorth.ca",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "storefrontnorth.ca",
+      "render": {
+        "group": "WEAKNESS",
+        "importance": 60,
+        "emphasis": "normal",
+        "compact_label": "Diagnosis — storefrontn…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:storefrontnorth.ca:4",
+      "label": "Risk — storefrontnorth.ca",
+      "source": "StoreDoctor",
+      "semantic_type": "RISK",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:storefrontnorth.ca",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "storefrontnorth.ca",
+      "render": {
+        "group": "RISK",
+        "importance": 30,
+        "emphasis": "low",
+        "compact_label": "Risk — storefrontnorth.…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:storefrontnorth.ca:5",
+      "label": "Opportunity — storefrontnorth.ca",
+      "source": "StoreDoctor",
+      "semantic_type": "OPPORTUNITY",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:storefrontnorth.ca",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "storefrontnorth.ca",
+      "render": {
+        "group": "OPPORTUNITY",
+        "importance": 32,
+        "emphasis": "low",
+        "compact_label": "Opportunity — storefron…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:storefrontnorth.ca:6",
+      "label": "Recommendation — storefrontnorth.ca",
+      "source": "StoreDoctor",
+      "semantic_type": "RECOMMENDATION",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:storefrontnorth.ca",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "storefrontnorth.ca",
+      "render": {
+        "group": "RECOMMENDATION",
+        "importance": 28,
+        "emphasis": "low",
+        "compact_label": "Recommendation — storef…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:storefrontnorth.ca:7",
+      "label": "Extra Signal D — storefrontnorth.ca",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:storefrontnorth.ca",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "storefrontnorth.ca",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 34,
+        "emphasis": "low",
+        "compact_label": "Extra Signal D — storef…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:storefrontnorth.ca:8",
+      "label": "Extra Signal E — storefrontnorth.ca",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:storefrontnorth.ca",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "storefrontnorth.ca",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 33,
+        "emphasis": "low",
+        "compact_label": "Extra Signal E — storef…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "store:luxeboutique.uk",
+      "label": "luxeboutique.uk",
+      "source": "StoreRadar",
+      "semantic_type": "CONTEXT",
+      "confidence": 1.0,
+      "cluster_id": "MERCHANT:luxeboutique.uk",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "luxeboutique.uk",
+      "render": {
+        "group": "STORE",
+        "importance": 70,
+        "emphasis": "normal",
+        "compact_label": "luxeboutique.uk",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:luxeboutique.uk:0",
+      "label": "Signal A — luxeboutique.uk",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:luxeboutique.uk",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "luxeboutique.uk",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 45,
+        "emphasis": "normal",
+        "compact_label": "Signal A — luxeboutique…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:luxeboutique.uk:1",
+      "label": "Signal B — luxeboutique.uk",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:luxeboutique.uk",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "luxeboutique.uk",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 42,
+        "emphasis": "normal",
+        "compact_label": "Signal B — luxeboutique…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:luxeboutique.uk:2",
+      "label": "Signal C — luxeboutique.uk",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:luxeboutique.uk",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "luxeboutique.uk",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 38,
+        "emphasis": "low",
+        "compact_label": "Signal C — luxeboutique…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:luxeboutique.uk:3",
+      "label": "Diagnosis — luxeboutique.uk",
+      "source": "StoreDoctor",
+      "semantic_type": "STRENGTH",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:luxeboutique.uk",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "luxeboutique.uk",
+      "render": {
+        "group": "STRENGTH",
+        "importance": 60,
+        "emphasis": "normal",
+        "compact_label": "Diagnosis — luxeboutiqu…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:luxeboutique.uk:4",
+      "label": "Risk — luxeboutique.uk",
+      "source": "StoreDoctor",
+      "semantic_type": "RISK",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:luxeboutique.uk",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "luxeboutique.uk",
+      "render": {
+        "group": "RISK",
+        "importance": 30,
+        "emphasis": "low",
+        "compact_label": "Risk — luxeboutique.uk",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:luxeboutique.uk:5",
+      "label": "Opportunity — luxeboutique.uk",
+      "source": "StoreDoctor",
+      "semantic_type": "OPPORTUNITY",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:luxeboutique.uk",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "luxeboutique.uk",
+      "render": {
+        "group": "OPPORTUNITY",
+        "importance": 32,
+        "emphasis": "low",
+        "compact_label": "Opportunity — luxebouti…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:luxeboutique.uk:6",
+      "label": "Recommendation — luxeboutique.uk",
+      "source": "StoreDoctor",
+      "semantic_type": "RECOMMENDATION",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:luxeboutique.uk",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "luxeboutique.uk",
+      "render": {
+        "group": "RECOMMENDATION",
+        "importance": 28,
+        "emphasis": "low",
+        "compact_label": "Recommendation — luxebo…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:luxeboutique.uk:7",
+      "label": "Extra Signal D — luxeboutique.uk",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:luxeboutique.uk",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "luxeboutique.uk",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 34,
+        "emphasis": "low",
+        "compact_label": "Extra Signal D — luxebo…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:luxeboutique.uk:8",
+      "label": "Extra Signal E — luxeboutique.uk",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:luxeboutique.uk",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "luxeboutique.uk",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 33,
+        "emphasis": "low",
+        "compact_label": "Extra Signal E — luxebo…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "store:quickcart.au",
+      "label": "quickcart.au",
+      "source": "StoreRadar",
+      "semantic_type": "CONTEXT",
+      "confidence": 1.0,
+      "cluster_id": "MERCHANT:quickcart.au",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "quickcart.au",
+      "render": {
+        "group": "STORE",
+        "importance": 70,
+        "emphasis": "normal",
+        "compact_label": "quickcart.au",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:quickcart.au:0",
+      "label": "Signal A — quickcart.au",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:quickcart.au",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "quickcart.au",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 45,
+        "emphasis": "normal",
+        "compact_label": "Signal A — quickcart.au",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:quickcart.au:1",
+      "label": "Signal B — quickcart.au",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:quickcart.au",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "quickcart.au",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 42,
+        "emphasis": "normal",
+        "compact_label": "Signal B — quickcart.au",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:quickcart.au:2",
+      "label": "Signal C — quickcart.au",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:quickcart.au",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "quickcart.au",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 38,
+        "emphasis": "low",
+        "compact_label": "Signal C — quickcart.au",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:quickcart.au:3",
+      "label": "Diagnosis — quickcart.au",
+      "source": "StoreDoctor",
+      "semantic_type": "STRENGTH",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:quickcart.au",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "quickcart.au",
+      "render": {
+        "group": "STRENGTH",
+        "importance": 60,
+        "emphasis": "normal",
+        "compact_label": "Diagnosis — quickcart.au",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:quickcart.au:4",
+      "label": "Risk — quickcart.au",
+      "source": "StoreDoctor",
+      "semantic_type": "RISK",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:quickcart.au",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "quickcart.au",
+      "render": {
+        "group": "RISK",
+        "importance": 30,
+        "emphasis": "low",
+        "compact_label": "Risk — quickcart.au",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:quickcart.au:5",
+      "label": "Opportunity — quickcart.au",
+      "source": "StoreDoctor",
+      "semantic_type": "OPPORTUNITY",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:quickcart.au",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "quickcart.au",
+      "render": {
+        "group": "OPPORTUNITY",
+        "importance": 32,
+        "emphasis": "low",
+        "compact_label": "Opportunity — quickcart…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:quickcart.au:6",
+      "label": "Recommendation — quickcart.au",
+      "source": "StoreDoctor",
+      "semantic_type": "RECOMMENDATION",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:quickcart.au",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "quickcart.au",
+      "render": {
+        "group": "RECOMMENDATION",
+        "importance": 28,
+        "emphasis": "low",
+        "compact_label": "Recommendation — quickc…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:quickcart.au:7",
+      "label": "Extra Signal D — quickcart.au",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:quickcart.au",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "quickcart.au",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 34,
+        "emphasis": "low",
+        "compact_label": "Extra Signal D — quickc…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:quickcart.au:8",
+      "label": "Extra Signal E — quickcart.au",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:quickcart.au",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "quickcart.au",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 33,
+        "emphasis": "low",
+        "compact_label": "Extra Signal E — quickc…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "store:trusted-quiet.example.com",
+      "label": "trusted-quiet.example.com",
+      "source": "StoreRadar",
+      "semantic_type": "CONTEXT",
+      "confidence": 1.0,
+      "cluster_id": "MERCHANT:trusted-quiet.example.com",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "trusted-quiet.example.com",
+      "render": {
+        "group": "STORE",
+        "importance": 70,
+        "emphasis": "normal",
+        "compact_label": "trusted-quiet.example.c…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:trusted-quiet.example.com:0",
+      "label": "Signal A — trusted-quiet.example.com",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:trusted-quiet.example.com",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "trusted-quiet.example.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 45,
+        "emphasis": "normal",
+        "compact_label": "Signal A — trusted-quie…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:trusted-quiet.example.com:1",
+      "label": "Signal B — trusted-quiet.example.com",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:trusted-quiet.example.com",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "trusted-quiet.example.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 42,
+        "emphasis": "normal",
+        "compact_label": "Signal B — trusted-quie…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:trusted-quiet.example.com:2",
+      "label": "Signal C — trusted-quiet.example.com",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:trusted-quiet.example.com",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "trusted-quiet.example.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 38,
+        "emphasis": "low",
+        "compact_label": "Signal C — trusted-quie…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:trusted-quiet.example.com:3",
+      "label": "Diagnosis — trusted-quiet.example.com",
+      "source": "StoreDoctor",
+      "semantic_type": "STRENGTH",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:trusted-quiet.example.com",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "trusted-quiet.example.com",
+      "render": {
+        "group": "STRENGTH",
+        "importance": 60,
+        "emphasis": "normal",
+        "compact_label": "Diagnosis — trusted-qui…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:trusted-quiet.example.com:4",
+      "label": "Risk — trusted-quiet.example.com",
+      "source": "StoreDoctor",
+      "semantic_type": "RISK",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:trusted-quiet.example.com",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "trusted-quiet.example.com",
+      "render": {
+        "group": "RISK",
+        "importance": 30,
+        "emphasis": "low",
+        "compact_label": "Risk — trusted-quiet.ex…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:trusted-quiet.example.com:5",
+      "label": "Opportunity — trusted-quiet.example.com",
+      "source": "StoreDoctor",
+      "semantic_type": "OPPORTUNITY",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:trusted-quiet.example.com",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "trusted-quiet.example.com",
+      "render": {
+        "group": "OPPORTUNITY",
+        "importance": 32,
+        "emphasis": "low",
+        "compact_label": "Opportunity — trusted-q…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:trusted-quiet.example.com:6",
+      "label": "Recommendation — trusted-quiet.example.com",
+      "source": "StoreDoctor",
+      "semantic_type": "RECOMMENDATION",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:trusted-quiet.example.com",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "trusted-quiet.example.com",
+      "render": {
+        "group": "RECOMMENDATION",
+        "importance": 28,
+        "emphasis": "low",
+        "compact_label": "Recommendation — truste…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:trusted-quiet.example.com:7",
+      "label": "Extra Signal D — trusted-quiet.example.com",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:trusted-quiet.example.com",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "trusted-quiet.example.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 34,
+        "emphasis": "low",
+        "compact_label": "Extra Signal D — truste…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:trusted-quiet.example.com:8",
+      "label": "Extra Signal E — trusted-quiet.example.com",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:trusted-quiet.example.com",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "trusted-quiet.example.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 33,
+        "emphasis": "low",
+        "compact_label": "Extra Signal E — truste…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "store:bingeknitting.mx",
+      "label": "bingeknitting.mx",
+      "source": "StoreRadar",
+      "semantic_type": "CONTEXT",
+      "confidence": 1.0,
+      "cluster_id": "MERCHANT:bingeknitting.mx",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "bingeknitting.mx",
+      "render": {
+        "group": "STORE",
+        "importance": 70,
+        "emphasis": "normal",
+        "compact_label": "bingeknitting.mx",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:bingeknitting.mx:0",
+      "label": "Signal A — bingeknitting.mx",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:bingeknitting.mx",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "bingeknitting.mx",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 45,
+        "emphasis": "normal",
+        "compact_label": "Signal A — bingeknittin…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:bingeknitting.mx:1",
+      "label": "Signal B — bingeknitting.mx",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:bingeknitting.mx",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "bingeknitting.mx",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 42,
+        "emphasis": "normal",
+        "compact_label": "Signal B — bingeknittin…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:bingeknitting.mx:2",
+      "label": "Signal C — bingeknitting.mx",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:bingeknitting.mx",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "bingeknitting.mx",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 38,
+        "emphasis": "low",
+        "compact_label": "Signal C — bingeknittin…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:bingeknitting.mx:3",
+      "label": "Diagnosis — bingeknitting.mx",
+      "source": "StoreDoctor",
+      "semantic_type": "STRENGTH",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:bingeknitting.mx",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "bingeknitting.mx",
+      "render": {
+        "group": "STRENGTH",
+        "importance": 60,
+        "emphasis": "normal",
+        "compact_label": "Diagnosis — bingeknitti…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:bingeknitting.mx:4",
+      "label": "Risk — bingeknitting.mx",
+      "source": "StoreDoctor",
+      "semantic_type": "RISK",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:bingeknitting.mx",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "bingeknitting.mx",
+      "render": {
+        "group": "RISK",
+        "importance": 30,
+        "emphasis": "low",
+        "compact_label": "Risk — bingeknitting.mx",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:bingeknitting.mx:5",
+      "label": "Opportunity — bingeknitting.mx",
+      "source": "StoreDoctor",
+      "semantic_type": "OPPORTUNITY",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:bingeknitting.mx",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "bingeknitting.mx",
+      "render": {
+        "group": "OPPORTUNITY",
+        "importance": 32,
+        "emphasis": "low",
+        "compact_label": "Opportunity — bingeknit…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:bingeknitting.mx:6",
+      "label": "Recommendation — bingeknitting.mx",
+      "source": "StoreDoctor",
+      "semantic_type": "RECOMMENDATION",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:bingeknitting.mx",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "bingeknitting.mx",
+      "render": {
+        "group": "RECOMMENDATION",
+        "importance": 28,
+        "emphasis": "low",
+        "compact_label": "Recommendation — bingek…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:bingeknitting.mx:7",
+      "label": "Extra Signal D — bingeknitting.mx",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:bingeknitting.mx",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "bingeknitting.mx",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 34,
+        "emphasis": "low",
+        "compact_label": "Extra Signal D — bingek…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "MERCHANT:bingeknitting.mx:8",
+      "label": "Extra Signal E — bingeknitting.mx",
+      "source": "StoreDoctor",
+      "semantic_type": "EVIDENCE",
+      "confidence": 0.75,
+      "cluster_id": "MERCHANT:bingeknitting.mx",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "bingeknitting.mx",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 33,
+        "emphasis": "low",
+        "compact_label": "Extra Signal E — bingek…",
+        "value_label": null,
+        "visual_only": false
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e:MERCHANT:soulfireclothing.com:sig0",
+      "from": "MERCHANT:soulfireclothing.com:0",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:soulfireclothing.com:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:soulfireclothing.com:sig1",
+      "from": "MERCHANT:soulfireclothing.com:1",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:soulfireclothing.com:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:soulfireclothing.com:sig2",
+      "from": "MERCHANT:soulfireclothing.com:2",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:soulfireclothing.com:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:soulfireclothing.com:sig7",
+      "from": "MERCHANT:soulfireclothing.com:7",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:soulfireclothing.com:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:soulfireclothing.com:sig8",
+      "from": "MERCHANT:soulfireclothing.com:8",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:soulfireclothing.com:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:soulfireclothing.com:store",
+      "from": "store:soulfireclothing.com",
+      "relation": "HAS",
+      "to": "MERCHANT:soulfireclothing.com:3",
+      "confidence": 0.7,
+      "render": {
+        "importance": 45,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:soulfireclothing.com:risk",
+      "from": "MERCHANT:soulfireclothing.com:3",
+      "relation": "MAY_CAUSE",
+      "to": "MERCHANT:soulfireclothing.com:4",
+      "confidence": 0.5,
+      "render": {
+        "importance": 35,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:soulfireclothing.com:opp",
+      "from": "MERCHANT:soulfireclothing.com:3",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:soulfireclothing.com:5",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:soulfireclothing.com:rec",
+      "from": "MERCHANT:soulfireclothing.com:5",
+      "relation": "RECOMMENDS",
+      "to": "MERCHANT:soulfireclothing.com:6",
+      "confidence": 0.6,
+      "render": {
+        "importance": 40,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:soulfireclothing.com:to-pattern",
+      "from": "MERCHANT:soulfireclothing.com:3",
+      "relation": "SUPPORTS",
+      "to": "pattern:media_rich_product_page",
+      "confidence": 0.8,
+      "render": {
+        "importance": 80,
+        "animated": true,
+        "emphasis": "high"
+      }
+    },
+    {
+      "id": "e:MERCHANT:cgawatches.com:sig0",
+      "from": "MERCHANT:cgawatches.com:0",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:cgawatches.com:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:cgawatches.com:sig1",
+      "from": "MERCHANT:cgawatches.com:1",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:cgawatches.com:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:cgawatches.com:sig2",
+      "from": "MERCHANT:cgawatches.com:2",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:cgawatches.com:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:cgawatches.com:sig7",
+      "from": "MERCHANT:cgawatches.com:7",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:cgawatches.com:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:cgawatches.com:sig8",
+      "from": "MERCHANT:cgawatches.com:8",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:cgawatches.com:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:cgawatches.com:store",
+      "from": "store:cgawatches.com",
+      "relation": "HAS",
+      "to": "MERCHANT:cgawatches.com:3",
+      "confidence": 0.7,
+      "render": {
+        "importance": 45,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:cgawatches.com:risk",
+      "from": "MERCHANT:cgawatches.com:3",
+      "relation": "MAY_CAUSE",
+      "to": "MERCHANT:cgawatches.com:4",
+      "confidence": 0.5,
+      "render": {
+        "importance": 35,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:cgawatches.com:opp",
+      "from": "MERCHANT:cgawatches.com:3",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:cgawatches.com:5",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:cgawatches.com:rec",
+      "from": "MERCHANT:cgawatches.com:5",
+      "relation": "RECOMMENDS",
+      "to": "MERCHANT:cgawatches.com:6",
+      "confidence": 0.6,
+      "render": {
+        "importance": 40,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:cgawatches.com:to-pattern",
+      "from": "MERCHANT:cgawatches.com:3",
+      "relation": "SUPPORTS",
+      "to": "pattern:media_rich_product_page",
+      "confidence": 0.8,
+      "render": {
+        "importance": 80,
+        "animated": true,
+        "emphasis": "high"
+      }
+    },
+    {
+      "id": "e:MERCHANT:bettymaewrote.com:sig0",
+      "from": "MERCHANT:bettymaewrote.com:0",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:bettymaewrote.com:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:bettymaewrote.com:sig1",
+      "from": "MERCHANT:bettymaewrote.com:1",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:bettymaewrote.com:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:bettymaewrote.com:sig2",
+      "from": "MERCHANT:bettymaewrote.com:2",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:bettymaewrote.com:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:bettymaewrote.com:sig7",
+      "from": "MERCHANT:bettymaewrote.com:7",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:bettymaewrote.com:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:bettymaewrote.com:sig8",
+      "from": "MERCHANT:bettymaewrote.com:8",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:bettymaewrote.com:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:bettymaewrote.com:store",
+      "from": "store:bettymaewrote.com",
+      "relation": "HAS",
+      "to": "MERCHANT:bettymaewrote.com:3",
+      "confidence": 0.7,
+      "render": {
+        "importance": 45,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:bettymaewrote.com:risk",
+      "from": "MERCHANT:bettymaewrote.com:3",
+      "relation": "MAY_CAUSE",
+      "to": "MERCHANT:bettymaewrote.com:4",
+      "confidence": 0.5,
+      "render": {
+        "importance": 35,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:bettymaewrote.com:opp",
+      "from": "MERCHANT:bettymaewrote.com:3",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:bettymaewrote.com:5",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:bettymaewrote.com:rec",
+      "from": "MERCHANT:bettymaewrote.com:5",
+      "relation": "RECOMMENDS",
+      "to": "MERCHANT:bettymaewrote.com:6",
+      "confidence": 0.6,
+      "render": {
+        "importance": 40,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:bettymaewrote.com:to-pattern",
+      "from": "MERCHANT:bettymaewrote.com:3",
+      "relation": "SUPPORTS",
+      "to": "pattern:media_rich_product_page",
+      "confidence": 0.8,
+      "render": {
+        "importance": 80,
+        "animated": true,
+        "emphasis": "high"
+      }
+    },
+    {
+      "id": "e:MERCHANT:dromedairy.us:sig0",
+      "from": "MERCHANT:dromedairy.us:0",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:dromedairy.us:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:dromedairy.us:sig1",
+      "from": "MERCHANT:dromedairy.us:1",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:dromedairy.us:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:dromedairy.us:sig2",
+      "from": "MERCHANT:dromedairy.us:2",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:dromedairy.us:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:dromedairy.us:sig7",
+      "from": "MERCHANT:dromedairy.us:7",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:dromedairy.us:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:dromedairy.us:sig8",
+      "from": "MERCHANT:dromedairy.us:8",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:dromedairy.us:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:dromedairy.us:store",
+      "from": "store:dromedairy.us",
+      "relation": "HAS",
+      "to": "MERCHANT:dromedairy.us:3",
+      "confidence": 0.7,
+      "render": {
+        "importance": 45,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:dromedairy.us:risk",
+      "from": "MERCHANT:dromedairy.us:3",
+      "relation": "MAY_CAUSE",
+      "to": "MERCHANT:dromedairy.us:4",
+      "confidence": 0.5,
+      "render": {
+        "importance": 35,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:dromedairy.us:opp",
+      "from": "MERCHANT:dromedairy.us:3",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:dromedairy.us:5",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:dromedairy.us:rec",
+      "from": "MERCHANT:dromedairy.us:5",
+      "relation": "RECOMMENDS",
+      "to": "MERCHANT:dromedairy.us:6",
+      "confidence": 0.6,
+      "render": {
+        "importance": 40,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:dromedairy.us:to-pattern",
+      "from": "MERCHANT:dromedairy.us:3",
+      "relation": "WEAKENS",
+      "to": "pattern:trust_gap",
+      "confidence": 0.8,
+      "render": {
+        "importance": 80,
+        "animated": true,
+        "emphasis": "high"
+      }
+    },
+    {
+      "id": "e:MERCHANT:cozycandles.de:sig0",
+      "from": "MERCHANT:cozycandles.de:0",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:cozycandles.de:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:cozycandles.de:sig1",
+      "from": "MERCHANT:cozycandles.de:1",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:cozycandles.de:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:cozycandles.de:sig2",
+      "from": "MERCHANT:cozycandles.de:2",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:cozycandles.de:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:cozycandles.de:sig7",
+      "from": "MERCHANT:cozycandles.de:7",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:cozycandles.de:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:cozycandles.de:sig8",
+      "from": "MERCHANT:cozycandles.de:8",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:cozycandles.de:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:cozycandles.de:store",
+      "from": "store:cozycandles.de",
+      "relation": "HAS",
+      "to": "MERCHANT:cozycandles.de:3",
+      "confidence": 0.7,
+      "render": {
+        "importance": 45,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:cozycandles.de:risk",
+      "from": "MERCHANT:cozycandles.de:3",
+      "relation": "MAY_CAUSE",
+      "to": "MERCHANT:cozycandles.de:4",
+      "confidence": 0.5,
+      "render": {
+        "importance": 35,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:cozycandles.de:opp",
+      "from": "MERCHANT:cozycandles.de:3",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:cozycandles.de:5",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:cozycandles.de:rec",
+      "from": "MERCHANT:cozycandles.de:5",
+      "relation": "RECOMMENDS",
+      "to": "MERCHANT:cozycandles.de:6",
+      "confidence": 0.6,
+      "render": {
+        "importance": 40,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:cozycandles.de:to-pattern",
+      "from": "MERCHANT:cozycandles.de:3",
+      "relation": "WEAKENS",
+      "to": "pattern:trust_gap",
+      "confidence": 0.8,
+      "render": {
+        "importance": 80,
+        "animated": true,
+        "emphasis": "high"
+      }
+    },
+    {
+      "id": "e:MERCHANT:storefrontnorth.ca:sig0",
+      "from": "MERCHANT:storefrontnorth.ca:0",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:storefrontnorth.ca:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:storefrontnorth.ca:sig1",
+      "from": "MERCHANT:storefrontnorth.ca:1",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:storefrontnorth.ca:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:storefrontnorth.ca:sig2",
+      "from": "MERCHANT:storefrontnorth.ca:2",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:storefrontnorth.ca:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:storefrontnorth.ca:sig7",
+      "from": "MERCHANT:storefrontnorth.ca:7",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:storefrontnorth.ca:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:storefrontnorth.ca:sig8",
+      "from": "MERCHANT:storefrontnorth.ca:8",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:storefrontnorth.ca:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:storefrontnorth.ca:store",
+      "from": "store:storefrontnorth.ca",
+      "relation": "HAS",
+      "to": "MERCHANT:storefrontnorth.ca:3",
+      "confidence": 0.7,
+      "render": {
+        "importance": 45,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:storefrontnorth.ca:risk",
+      "from": "MERCHANT:storefrontnorth.ca:3",
+      "relation": "MAY_CAUSE",
+      "to": "MERCHANT:storefrontnorth.ca:4",
+      "confidence": 0.5,
+      "render": {
+        "importance": 35,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:storefrontnorth.ca:opp",
+      "from": "MERCHANT:storefrontnorth.ca:3",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:storefrontnorth.ca:5",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:storefrontnorth.ca:rec",
+      "from": "MERCHANT:storefrontnorth.ca:5",
+      "relation": "RECOMMENDS",
+      "to": "MERCHANT:storefrontnorth.ca:6",
+      "confidence": 0.6,
+      "render": {
+        "importance": 40,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:storefrontnorth.ca:to-pattern",
+      "from": "MERCHANT:storefrontnorth.ca:3",
+      "relation": "WEAKENS",
+      "to": "pattern:trust_gap",
+      "confidence": 0.8,
+      "render": {
+        "importance": 80,
+        "animated": true,
+        "emphasis": "high"
+      }
+    },
+    {
+      "id": "e:MERCHANT:luxeboutique.uk:sig0",
+      "from": "MERCHANT:luxeboutique.uk:0",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:luxeboutique.uk:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:luxeboutique.uk:sig1",
+      "from": "MERCHANT:luxeboutique.uk:1",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:luxeboutique.uk:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:luxeboutique.uk:sig2",
+      "from": "MERCHANT:luxeboutique.uk:2",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:luxeboutique.uk:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:luxeboutique.uk:sig7",
+      "from": "MERCHANT:luxeboutique.uk:7",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:luxeboutique.uk:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:luxeboutique.uk:sig8",
+      "from": "MERCHANT:luxeboutique.uk:8",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:luxeboutique.uk:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:luxeboutique.uk:store",
+      "from": "store:luxeboutique.uk",
+      "relation": "HAS",
+      "to": "MERCHANT:luxeboutique.uk:3",
+      "confidence": 0.7,
+      "render": {
+        "importance": 45,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:luxeboutique.uk:risk",
+      "from": "MERCHANT:luxeboutique.uk:3",
+      "relation": "MAY_CAUSE",
+      "to": "MERCHANT:luxeboutique.uk:4",
+      "confidence": 0.5,
+      "render": {
+        "importance": 35,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:luxeboutique.uk:opp",
+      "from": "MERCHANT:luxeboutique.uk:3",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:luxeboutique.uk:5",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:luxeboutique.uk:rec",
+      "from": "MERCHANT:luxeboutique.uk:5",
+      "relation": "RECOMMENDS",
+      "to": "MERCHANT:luxeboutique.uk:6",
+      "confidence": 0.6,
+      "render": {
+        "importance": 40,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:luxeboutique.uk:to-pattern",
+      "from": "MERCHANT:luxeboutique.uk:3",
+      "relation": "SUPPORTS",
+      "to": "pattern:faq_benefits_media_combo",
+      "confidence": 0.8,
+      "render": {
+        "importance": 80,
+        "animated": true,
+        "emphasis": "high"
+      }
+    },
+    {
+      "id": "e:MERCHANT:quickcart.au:sig0",
+      "from": "MERCHANT:quickcart.au:0",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:quickcart.au:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:quickcart.au:sig1",
+      "from": "MERCHANT:quickcart.au:1",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:quickcart.au:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:quickcart.au:sig2",
+      "from": "MERCHANT:quickcart.au:2",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:quickcart.au:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:quickcart.au:sig7",
+      "from": "MERCHANT:quickcart.au:7",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:quickcart.au:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:quickcart.au:sig8",
+      "from": "MERCHANT:quickcart.au:8",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:quickcart.au:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:quickcart.au:store",
+      "from": "store:quickcart.au",
+      "relation": "HAS",
+      "to": "MERCHANT:quickcart.au:3",
+      "confidence": 0.7,
+      "render": {
+        "importance": 45,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:quickcart.au:risk",
+      "from": "MERCHANT:quickcart.au:3",
+      "relation": "MAY_CAUSE",
+      "to": "MERCHANT:quickcart.au:4",
+      "confidence": 0.5,
+      "render": {
+        "importance": 35,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:quickcart.au:opp",
+      "from": "MERCHANT:quickcart.au:3",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:quickcart.au:5",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:quickcart.au:rec",
+      "from": "MERCHANT:quickcart.au:5",
+      "relation": "RECOMMENDS",
+      "to": "MERCHANT:quickcart.au:6",
+      "confidence": 0.6,
+      "render": {
+        "importance": 40,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:quickcart.au:to-pattern",
+      "from": "MERCHANT:quickcart.au:3",
+      "relation": "SUPPORTS",
+      "to": "pattern:faq_benefits_media_combo",
+      "confidence": 0.8,
+      "render": {
+        "importance": 80,
+        "animated": true,
+        "emphasis": "high"
+      }
+    },
+    {
+      "id": "e:MERCHANT:trusted-quiet.example.com:sig0",
+      "from": "MERCHANT:trusted-quiet.example.com:0",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:trusted-quiet.example.com:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:trusted-quiet.example.com:sig1",
+      "from": "MERCHANT:trusted-quiet.example.com:1",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:trusted-quiet.example.com:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:trusted-quiet.example.com:sig2",
+      "from": "MERCHANT:trusted-quiet.example.com:2",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:trusted-quiet.example.com:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:trusted-quiet.example.com:sig7",
+      "from": "MERCHANT:trusted-quiet.example.com:7",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:trusted-quiet.example.com:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:trusted-quiet.example.com:sig8",
+      "from": "MERCHANT:trusted-quiet.example.com:8",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:trusted-quiet.example.com:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:trusted-quiet.example.com:store",
+      "from": "store:trusted-quiet.example.com",
+      "relation": "HAS",
+      "to": "MERCHANT:trusted-quiet.example.com:3",
+      "confidence": 0.7,
+      "render": {
+        "importance": 45,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:trusted-quiet.example.com:risk",
+      "from": "MERCHANT:trusted-quiet.example.com:3",
+      "relation": "MAY_CAUSE",
+      "to": "MERCHANT:trusted-quiet.example.com:4",
+      "confidence": 0.5,
+      "render": {
+        "importance": 35,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:trusted-quiet.example.com:opp",
+      "from": "MERCHANT:trusted-quiet.example.com:3",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:trusted-quiet.example.com:5",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:trusted-quiet.example.com:rec",
+      "from": "MERCHANT:trusted-quiet.example.com:5",
+      "relation": "RECOMMENDS",
+      "to": "MERCHANT:trusted-quiet.example.com:6",
+      "confidence": 0.6,
+      "render": {
+        "importance": 40,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:trusted-quiet.example.com:to-pattern",
+      "from": "MERCHANT:trusted-quiet.example.com:3",
+      "relation": "SUPPORTS",
+      "to": "pattern:faq_benefits_media_combo",
+      "confidence": 0.8,
+      "render": {
+        "importance": 80,
+        "animated": true,
+        "emphasis": "high"
+      }
+    },
+    {
+      "id": "e:MERCHANT:bingeknitting.mx:sig0",
+      "from": "MERCHANT:bingeknitting.mx:0",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:bingeknitting.mx:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:bingeknitting.mx:sig1",
+      "from": "MERCHANT:bingeknitting.mx:1",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:bingeknitting.mx:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:bingeknitting.mx:sig2",
+      "from": "MERCHANT:bingeknitting.mx:2",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:bingeknitting.mx:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:bingeknitting.mx:sig7",
+      "from": "MERCHANT:bingeknitting.mx:7",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:bingeknitting.mx:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:bingeknitting.mx:sig8",
+      "from": "MERCHANT:bingeknitting.mx:8",
+      "relation": "SUPPORTS",
+      "to": "MERCHANT:bingeknitting.mx:3",
+      "confidence": 0.75,
+      "render": {
+        "importance": 65,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:bingeknitting.mx:store",
+      "from": "store:bingeknitting.mx",
+      "relation": "HAS",
+      "to": "MERCHANT:bingeknitting.mx:3",
+      "confidence": 0.7,
+      "render": {
+        "importance": 45,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:bingeknitting.mx:risk",
+      "from": "MERCHANT:bingeknitting.mx:3",
+      "relation": "MAY_CAUSE",
+      "to": "MERCHANT:bingeknitting.mx:4",
+      "confidence": 0.5,
+      "render": {
+        "importance": 35,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:bingeknitting.mx:opp",
+      "from": "MERCHANT:bingeknitting.mx:3",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:bingeknitting.mx:5",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:bingeknitting.mx:rec",
+      "from": "MERCHANT:bingeknitting.mx:5",
+      "relation": "RECOMMENDS",
+      "to": "MERCHANT:bingeknitting.mx:6",
+      "confidence": 0.6,
+      "render": {
+        "importance": 40,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:MERCHANT:bingeknitting.mx:to-pattern",
+      "from": "MERCHANT:bingeknitting.mx:3",
+      "relation": "SUPPORTS",
+      "to": "pattern:media_rich_product_page",
+      "confidence": 0.8,
+      "render": {
+        "importance": 80,
+        "animated": true,
+        "emphasis": "high"
+      }
+    },
+    {
+      "id": "e:ring:media_rich_product_page:0",
+      "from": "store:soulfireclothing.com",
+      "relation": "RELATED_TO",
+      "to": "store:cgawatches.com",
+      "confidence": 0.4,
+      "render": {
+        "importance": 20,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "e:ring:media_rich_product_page:1",
+      "from": "store:cgawatches.com",
+      "relation": "RELATED_TO",
+      "to": "store:bettymaewrote.com",
+      "confidence": 0.4,
+      "render": {
+        "importance": 20,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "e:ring:media_rich_product_page:2",
+      "from": "store:bettymaewrote.com",
+      "relation": "RELATED_TO",
+      "to": "store:bingeknitting.mx",
+      "confidence": 0.4,
+      "render": {
+        "importance": 20,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "e:ring:media_rich_product_page:3",
+      "from": "store:bingeknitting.mx",
+      "relation": "RELATED_TO",
+      "to": "store:soulfireclothing.com",
+      "confidence": 0.4,
+      "render": {
+        "importance": 20,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "e:ring:trust_gap:0",
+      "from": "store:dromedairy.us",
+      "relation": "RELATED_TO",
+      "to": "store:cozycandles.de",
+      "confidence": 0.4,
+      "render": {
+        "importance": 20,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "e:ring:trust_gap:1",
+      "from": "store:cozycandles.de",
+      "relation": "RELATED_TO",
+      "to": "store:storefrontnorth.ca",
+      "confidence": 0.4,
+      "render": {
+        "importance": 20,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "e:ring:trust_gap:2",
+      "from": "store:storefrontnorth.ca",
+      "relation": "RELATED_TO",
+      "to": "store:dromedairy.us",
+      "confidence": 0.4,
+      "render": {
+        "importance": 20,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "e:ring:faq_benefits_media_combo:0",
+      "from": "store:luxeboutique.uk",
+      "relation": "RELATED_TO",
+      "to": "store:quickcart.au",
+      "confidence": 0.4,
+      "render": {
+        "importance": 20,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "e:ring:faq_benefits_media_combo:1",
+      "from": "store:quickcart.au",
+      "relation": "RELATED_TO",
+      "to": "store:trusted-quiet.example.com",
+      "confidence": 0.4,
+      "render": {
+        "importance": 20,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "e:ring:faq_benefits_media_combo:2",
+      "from": "store:trusted-quiet.example.com",
+      "relation": "RELATED_TO",
+      "to": "store:luxeboutique.uk",
+      "confidence": 0.4,
+      "render": {
+        "importance": 20,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:110",
+      "from": "pattern:media_rich_product_page",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:cgawatches.com:0",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:111",
+      "from": "pattern:trust_gap",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:cgawatches.com:1",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:112",
+      "from": "pattern:faq_benefits_media_combo",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:cgawatches.com:2",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:113",
+      "from": "store:soulfireclothing.com",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:cgawatches.com:3",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:114",
+      "from": "MERCHANT:soulfireclothing.com:0",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:cgawatches.com:4",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:115",
+      "from": "MERCHANT:soulfireclothing.com:1",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:cgawatches.com:5",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:116",
+      "from": "MERCHANT:soulfireclothing.com:2",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:cgawatches.com:6",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:117",
+      "from": "MERCHANT:soulfireclothing.com:3",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:cgawatches.com:7",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:118",
+      "from": "MERCHANT:soulfireclothing.com:4",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:cgawatches.com:8",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:119",
+      "from": "MERCHANT:soulfireclothing.com:5",
+      "relation": "RELATED_TO",
+      "to": "store:bettymaewrote.com",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:120",
+      "from": "MERCHANT:soulfireclothing.com:6",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:bettymaewrote.com:0",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:121",
+      "from": "MERCHANT:soulfireclothing.com:7",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:bettymaewrote.com:1",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:122",
+      "from": "MERCHANT:soulfireclothing.com:8",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:bettymaewrote.com:2",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:123",
+      "from": "store:cgawatches.com",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:bettymaewrote.com:3",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:124",
+      "from": "MERCHANT:cgawatches.com:0",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:bettymaewrote.com:4",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:125",
+      "from": "MERCHANT:cgawatches.com:1",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:bettymaewrote.com:5",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:126",
+      "from": "MERCHANT:cgawatches.com:2",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:bettymaewrote.com:6",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:127",
+      "from": "MERCHANT:cgawatches.com:3",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:bettymaewrote.com:7",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:128",
+      "from": "MERCHANT:cgawatches.com:4",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:bettymaewrote.com:8",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:129",
+      "from": "MERCHANT:cgawatches.com:5",
+      "relation": "RELATED_TO",
+      "to": "store:dromedairy.us",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:130",
+      "from": "MERCHANT:cgawatches.com:6",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:dromedairy.us:0",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:131",
+      "from": "MERCHANT:cgawatches.com:7",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:dromedairy.us:1",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:132",
+      "from": "MERCHANT:cgawatches.com:8",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:dromedairy.us:2",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:133",
+      "from": "store:bettymaewrote.com",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:dromedairy.us:3",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:134",
+      "from": "MERCHANT:bettymaewrote.com:0",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:dromedairy.us:4",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:135",
+      "from": "MERCHANT:bettymaewrote.com:1",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:dromedairy.us:5",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:136",
+      "from": "MERCHANT:bettymaewrote.com:2",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:dromedairy.us:6",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:137",
+      "from": "MERCHANT:bettymaewrote.com:3",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:dromedairy.us:7",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:138",
+      "from": "MERCHANT:bettymaewrote.com:4",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:dromedairy.us:8",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:139",
+      "from": "MERCHANT:bettymaewrote.com:5",
+      "relation": "RELATED_TO",
+      "to": "store:cozycandles.de",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:140",
+      "from": "MERCHANT:bettymaewrote.com:6",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:cozycandles.de:0",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:141",
+      "from": "MERCHANT:bettymaewrote.com:7",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:cozycandles.de:1",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:142",
+      "from": "MERCHANT:bettymaewrote.com:8",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:cozycandles.de:2",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:143",
+      "from": "store:dromedairy.us",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:cozycandles.de:3",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:144",
+      "from": "MERCHANT:dromedairy.us:0",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:cozycandles.de:4",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:145",
+      "from": "MERCHANT:dromedairy.us:1",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:cozycandles.de:5",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:146",
+      "from": "MERCHANT:dromedairy.us:2",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:cozycandles.de:6",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:147",
+      "from": "MERCHANT:dromedairy.us:3",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:cozycandles.de:7",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:148",
+      "from": "MERCHANT:dromedairy.us:4",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:cozycandles.de:8",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:149",
+      "from": "MERCHANT:dromedairy.us:5",
+      "relation": "RELATED_TO",
+      "to": "store:storefrontnorth.ca",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:150",
+      "from": "MERCHANT:dromedairy.us:6",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:storefrontnorth.ca:0",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:151",
+      "from": "MERCHANT:dromedairy.us:7",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:storefrontnorth.ca:1",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:152",
+      "from": "MERCHANT:dromedairy.us:8",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:storefrontnorth.ca:2",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:153",
+      "from": "store:cozycandles.de",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:storefrontnorth.ca:3",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:154",
+      "from": "MERCHANT:cozycandles.de:0",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:storefrontnorth.ca:4",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:155",
+      "from": "MERCHANT:cozycandles.de:1",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:storefrontnorth.ca:5",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:156",
+      "from": "MERCHANT:cozycandles.de:2",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:storefrontnorth.ca:6",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:157",
+      "from": "MERCHANT:cozycandles.de:3",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:storefrontnorth.ca:7",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:158",
+      "from": "MERCHANT:cozycandles.de:4",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:storefrontnorth.ca:8",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:159",
+      "from": "MERCHANT:cozycandles.de:5",
+      "relation": "RELATED_TO",
+      "to": "store:luxeboutique.uk",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:160",
+      "from": "MERCHANT:cozycandles.de:6",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:luxeboutique.uk:0",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:161",
+      "from": "MERCHANT:cozycandles.de:7",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:luxeboutique.uk:1",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:162",
+      "from": "MERCHANT:cozycandles.de:8",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:luxeboutique.uk:2",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:163",
+      "from": "store:storefrontnorth.ca",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:luxeboutique.uk:3",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:164",
+      "from": "MERCHANT:storefrontnorth.ca:0",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:luxeboutique.uk:4",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:165",
+      "from": "MERCHANT:storefrontnorth.ca:1",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:luxeboutique.uk:5",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:166",
+      "from": "MERCHANT:storefrontnorth.ca:2",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:luxeboutique.uk:6",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:167",
+      "from": "MERCHANT:storefrontnorth.ca:3",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:luxeboutique.uk:7",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:168",
+      "from": "MERCHANT:storefrontnorth.ca:4",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:luxeboutique.uk:8",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:169",
+      "from": "MERCHANT:storefrontnorth.ca:5",
+      "relation": "RELATED_TO",
+      "to": "store:quickcart.au",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:170",
+      "from": "MERCHANT:storefrontnorth.ca:6",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:quickcart.au:0",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:171",
+      "from": "MERCHANT:storefrontnorth.ca:7",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:quickcart.au:1",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:172",
+      "from": "MERCHANT:storefrontnorth.ca:8",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:quickcart.au:2",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:173",
+      "from": "store:luxeboutique.uk",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:quickcart.au:3",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:174",
+      "from": "MERCHANT:luxeboutique.uk:0",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:quickcart.au:4",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:175",
+      "from": "MERCHANT:luxeboutique.uk:1",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:quickcart.au:5",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:176",
+      "from": "MERCHANT:luxeboutique.uk:2",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:quickcart.au:6",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:177",
+      "from": "MERCHANT:luxeboutique.uk:3",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:quickcart.au:7",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:178",
+      "from": "MERCHANT:luxeboutique.uk:4",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:quickcart.au:8",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:179",
+      "from": "MERCHANT:luxeboutique.uk:5",
+      "relation": "RELATED_TO",
+      "to": "store:trusted-quiet.example.com",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:180",
+      "from": "MERCHANT:luxeboutique.uk:6",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:trusted-quiet.example.com:0",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:181",
+      "from": "MERCHANT:luxeboutique.uk:7",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:trusted-quiet.example.com:1",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:182",
+      "from": "MERCHANT:luxeboutique.uk:8",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:trusted-quiet.example.com:2",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:183",
+      "from": "store:quickcart.au",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:trusted-quiet.example.com:3",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:184",
+      "from": "MERCHANT:quickcart.au:0",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:trusted-quiet.example.com:4",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:185",
+      "from": "MERCHANT:quickcart.au:1",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:trusted-quiet.example.com:5",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:186",
+      "from": "MERCHANT:quickcart.au:2",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:trusted-quiet.example.com:6",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:187",
+      "from": "MERCHANT:quickcart.au:3",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:trusted-quiet.example.com:7",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:188",
+      "from": "MERCHANT:quickcart.au:4",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:trusted-quiet.example.com:8",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:189",
+      "from": "MERCHANT:quickcart.au:5",
+      "relation": "RELATED_TO",
+      "to": "store:bingeknitting.mx",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:190",
+      "from": "MERCHANT:quickcart.au:6",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:bingeknitting.mx:0",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:191",
+      "from": "MERCHANT:quickcart.au:7",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:bingeknitting.mx:1",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:192",
+      "from": "MERCHANT:quickcart.au:8",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:bingeknitting.mx:2",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:193",
+      "from": "store:trusted-quiet.example.com",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:bingeknitting.mx:3",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:194",
+      "from": "MERCHANT:trusted-quiet.example.com:0",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:bingeknitting.mx:4",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:195",
+      "from": "MERCHANT:trusted-quiet.example.com:1",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:bingeknitting.mx:5",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:196",
+      "from": "MERCHANT:trusted-quiet.example.com:2",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:bingeknitting.mx:6",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:197",
+      "from": "MERCHANT:trusted-quiet.example.com:3",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:bingeknitting.mx:7",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:198",
+      "from": "MERCHANT:trusted-quiet.example.com:4",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:bingeknitting.mx:8",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:199",
+      "from": "MERCHANT:trusted-quiet.example.com:5",
+      "relation": "RELATED_TO",
+      "to": "pattern:media_rich_product_page",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:200",
+      "from": "MERCHANT:trusted-quiet.example.com:6",
+      "relation": "RELATED_TO",
+      "to": "pattern:trust_gap",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:201",
+      "from": "MERCHANT:trusted-quiet.example.com:7",
+      "relation": "RELATED_TO",
+      "to": "pattern:faq_benefits_media_combo",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:202",
+      "from": "MERCHANT:trusted-quiet.example.com:8",
+      "relation": "RELATED_TO",
+      "to": "store:soulfireclothing.com",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:203",
+      "from": "store:bingeknitting.mx",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:soulfireclothing.com:0",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:204",
+      "from": "MERCHANT:bingeknitting.mx:0",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:soulfireclothing.com:1",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:205",
+      "from": "MERCHANT:bingeknitting.mx:1",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:soulfireclothing.com:2",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:206",
+      "from": "MERCHANT:bingeknitting.mx:2",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:soulfireclothing.com:3",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:207",
+      "from": "MERCHANT:bingeknitting.mx:3",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:soulfireclothing.com:4",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:208",
+      "from": "MERCHANT:bingeknitting.mx:4",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:soulfireclothing.com:5",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:209",
+      "from": "MERCHANT:bingeknitting.mx:5",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:soulfireclothing.com:6",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:210",
+      "from": "MERCHANT:bingeknitting.mx:6",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:soulfireclothing.com:7",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:211",
+      "from": "MERCHANT:bingeknitting.mx:7",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:soulfireclothing.com:8",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:212",
+      "from": "MERCHANT:bingeknitting.mx:8",
+      "relation": "RELATED_TO",
+      "to": "store:cgawatches.com",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:213",
+      "from": "pattern:media_rich_product_page",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:cgawatches.com:1",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:214",
+      "from": "pattern:trust_gap",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:cgawatches.com:2",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:215",
+      "from": "pattern:faq_benefits_media_combo",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:cgawatches.com:3",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:216",
+      "from": "store:soulfireclothing.com",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:cgawatches.com:4",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:217",
+      "from": "MERCHANT:soulfireclothing.com:0",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:cgawatches.com:5",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:218",
+      "from": "MERCHANT:soulfireclothing.com:1",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:cgawatches.com:6",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:219",
+      "from": "MERCHANT:soulfireclothing.com:2",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:cgawatches.com:7",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:220",
+      "from": "MERCHANT:soulfireclothing.com:3",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:cgawatches.com:8",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:221",
+      "from": "MERCHANT:soulfireclothing.com:4",
+      "relation": "RELATED_TO",
+      "to": "store:bettymaewrote.com",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:222",
+      "from": "MERCHANT:soulfireclothing.com:5",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:bettymaewrote.com:0",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:223",
+      "from": "MERCHANT:soulfireclothing.com:6",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:bettymaewrote.com:1",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:224",
+      "from": "MERCHANT:soulfireclothing.com:7",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:bettymaewrote.com:2",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:225",
+      "from": "MERCHANT:soulfireclothing.com:8",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:bettymaewrote.com:3",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:226",
+      "from": "store:cgawatches.com",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:bettymaewrote.com:4",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:227",
+      "from": "MERCHANT:cgawatches.com:0",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:bettymaewrote.com:5",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:228",
+      "from": "MERCHANT:cgawatches.com:1",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:bettymaewrote.com:6",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:229",
+      "from": "MERCHANT:cgawatches.com:2",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:bettymaewrote.com:7",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:230",
+      "from": "MERCHANT:cgawatches.com:3",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:bettymaewrote.com:8",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:231",
+      "from": "MERCHANT:cgawatches.com:4",
+      "relation": "RELATED_TO",
+      "to": "store:dromedairy.us",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:232",
+      "from": "MERCHANT:cgawatches.com:5",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:dromedairy.us:0",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:233",
+      "from": "MERCHANT:cgawatches.com:6",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:dromedairy.us:1",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:234",
+      "from": "MERCHANT:cgawatches.com:7",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:dromedairy.us:2",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:235",
+      "from": "MERCHANT:cgawatches.com:8",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:dromedairy.us:3",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:236",
+      "from": "store:bettymaewrote.com",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:dromedairy.us:4",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:237",
+      "from": "MERCHANT:bettymaewrote.com:0",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:dromedairy.us:5",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:238",
+      "from": "MERCHANT:bettymaewrote.com:1",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:dromedairy.us:6",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:239",
+      "from": "MERCHANT:bettymaewrote.com:2",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:dromedairy.us:7",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:240",
+      "from": "MERCHANT:bettymaewrote.com:3",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:dromedairy.us:8",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:241",
+      "from": "MERCHANT:bettymaewrote.com:4",
+      "relation": "RELATED_TO",
+      "to": "store:cozycandles.de",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:242",
+      "from": "MERCHANT:bettymaewrote.com:5",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:cozycandles.de:0",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:243",
+      "from": "MERCHANT:bettymaewrote.com:6",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:cozycandles.de:1",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:244",
+      "from": "MERCHANT:bettymaewrote.com:7",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:cozycandles.de:2",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:245",
+      "from": "MERCHANT:bettymaewrote.com:8",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:cozycandles.de:3",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:246",
+      "from": "store:dromedairy.us",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:cozycandles.de:4",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:247",
+      "from": "MERCHANT:dromedairy.us:0",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:cozycandles.de:5",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:248",
+      "from": "MERCHANT:dromedairy.us:1",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:cozycandles.de:6",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:249",
+      "from": "MERCHANT:dromedairy.us:2",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:cozycandles.de:7",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:250",
+      "from": "MERCHANT:dromedairy.us:3",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:cozycandles.de:8",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:251",
+      "from": "MERCHANT:dromedairy.us:4",
+      "relation": "RELATED_TO",
+      "to": "store:storefrontnorth.ca",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:252",
+      "from": "MERCHANT:dromedairy.us:5",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:storefrontnorth.ca:0",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:253",
+      "from": "MERCHANT:dromedairy.us:6",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:storefrontnorth.ca:1",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:254",
+      "from": "MERCHANT:dromedairy.us:7",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:storefrontnorth.ca:2",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:255",
+      "from": "MERCHANT:dromedairy.us:8",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:storefrontnorth.ca:3",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:256",
+      "from": "store:cozycandles.de",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:storefrontnorth.ca:4",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:257",
+      "from": "MERCHANT:cozycandles.de:0",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:storefrontnorth.ca:5",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:258",
+      "from": "MERCHANT:cozycandles.de:1",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:storefrontnorth.ca:6",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:259",
+      "from": "MERCHANT:cozycandles.de:2",
+      "relation": "RELATED_TO",
+      "to": "MERCHANT:storefrontnorth.ca:7",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    }
+  ],
+  "clusters": [
+    {
+      "id": "PATTERN",
+      "label": "Pattern",
+      "node_ids": [
+        "pattern:media_rich_product_page",
+        "pattern:trust_gap",
+        "pattern:faq_benefits_media_combo"
+      ],
+      "taxonomy_key": "PATTERN"
+    },
+    {
+      "id": "MERCHANT:soulfireclothing.com",
+      "label": "soulfireclothing.com",
+      "node_ids": [
+        "store:soulfireclothing.com",
+        "MERCHANT:soulfireclothing.com:0",
+        "MERCHANT:soulfireclothing.com:1",
+        "MERCHANT:soulfireclothing.com:2",
+        "MERCHANT:soulfireclothing.com:3",
+        "MERCHANT:soulfireclothing.com:4",
+        "MERCHANT:soulfireclothing.com:5",
+        "MERCHANT:soulfireclothing.com:6",
+        "MERCHANT:soulfireclothing.com:7",
+        "MERCHANT:soulfireclothing.com:8"
+      ],
+      "taxonomy_key": "MERCHANT"
+    },
+    {
+      "id": "MERCHANT:cgawatches.com",
+      "label": "cgawatches.com",
+      "node_ids": [
+        "store:cgawatches.com",
+        "MERCHANT:cgawatches.com:0",
+        "MERCHANT:cgawatches.com:1",
+        "MERCHANT:cgawatches.com:2",
+        "MERCHANT:cgawatches.com:3",
+        "MERCHANT:cgawatches.com:4",
+        "MERCHANT:cgawatches.com:5",
+        "MERCHANT:cgawatches.com:6",
+        "MERCHANT:cgawatches.com:7",
+        "MERCHANT:cgawatches.com:8"
+      ],
+      "taxonomy_key": "MERCHANT"
+    },
+    {
+      "id": "MERCHANT:bettymaewrote.com",
+      "label": "bettymaewrote.com",
+      "node_ids": [
+        "store:bettymaewrote.com",
+        "MERCHANT:bettymaewrote.com:0",
+        "MERCHANT:bettymaewrote.com:1",
+        "MERCHANT:bettymaewrote.com:2",
+        "MERCHANT:bettymaewrote.com:3",
+        "MERCHANT:bettymaewrote.com:4",
+        "MERCHANT:bettymaewrote.com:5",
+        "MERCHANT:bettymaewrote.com:6",
+        "MERCHANT:bettymaewrote.com:7",
+        "MERCHANT:bettymaewrote.com:8"
+      ],
+      "taxonomy_key": "MERCHANT"
+    },
+    {
+      "id": "MERCHANT:dromedairy.us",
+      "label": "dromedairy.us",
+      "node_ids": [
+        "store:dromedairy.us",
+        "MERCHANT:dromedairy.us:0",
+        "MERCHANT:dromedairy.us:1",
+        "MERCHANT:dromedairy.us:2",
+        "MERCHANT:dromedairy.us:3",
+        "MERCHANT:dromedairy.us:4",
+        "MERCHANT:dromedairy.us:5",
+        "MERCHANT:dromedairy.us:6",
+        "MERCHANT:dromedairy.us:7",
+        "MERCHANT:dromedairy.us:8"
+      ],
+      "taxonomy_key": "MERCHANT"
+    },
+    {
+      "id": "MERCHANT:cozycandles.de",
+      "label": "cozycandles.de",
+      "node_ids": [
+        "store:cozycandles.de",
+        "MERCHANT:cozycandles.de:0",
+        "MERCHANT:cozycandles.de:1",
+        "MERCHANT:cozycandles.de:2",
+        "MERCHANT:cozycandles.de:3",
+        "MERCHANT:cozycandles.de:4",
+        "MERCHANT:cozycandles.de:5",
+        "MERCHANT:cozycandles.de:6",
+        "MERCHANT:cozycandles.de:7",
+        "MERCHANT:cozycandles.de:8"
+      ],
+      "taxonomy_key": "MERCHANT"
+    },
+    {
+      "id": "MERCHANT:storefrontnorth.ca",
+      "label": "storefrontnorth.ca",
+      "node_ids": [
+        "store:storefrontnorth.ca",
+        "MERCHANT:storefrontnorth.ca:0",
+        "MERCHANT:storefrontnorth.ca:1",
+        "MERCHANT:storefrontnorth.ca:2",
+        "MERCHANT:storefrontnorth.ca:3",
+        "MERCHANT:storefrontnorth.ca:4",
+        "MERCHANT:storefrontnorth.ca:5",
+        "MERCHANT:storefrontnorth.ca:6",
+        "MERCHANT:storefrontnorth.ca:7",
+        "MERCHANT:storefrontnorth.ca:8"
+      ],
+      "taxonomy_key": "MERCHANT"
+    },
+    {
+      "id": "MERCHANT:luxeboutique.uk",
+      "label": "luxeboutique.uk",
+      "node_ids": [
+        "store:luxeboutique.uk",
+        "MERCHANT:luxeboutique.uk:0",
+        "MERCHANT:luxeboutique.uk:1",
+        "MERCHANT:luxeboutique.uk:2",
+        "MERCHANT:luxeboutique.uk:3",
+        "MERCHANT:luxeboutique.uk:4",
+        "MERCHANT:luxeboutique.uk:5",
+        "MERCHANT:luxeboutique.uk:6",
+        "MERCHANT:luxeboutique.uk:7",
+        "MERCHANT:luxeboutique.uk:8"
+      ],
+      "taxonomy_key": "MERCHANT"
+    },
+    {
+      "id": "MERCHANT:quickcart.au",
+      "label": "quickcart.au",
+      "node_ids": [
+        "store:quickcart.au",
+        "MERCHANT:quickcart.au:0",
+        "MERCHANT:quickcart.au:1",
+        "MERCHANT:quickcart.au:2",
+        "MERCHANT:quickcart.au:3",
+        "MERCHANT:quickcart.au:4",
+        "MERCHANT:quickcart.au:5",
+        "MERCHANT:quickcart.au:6",
+        "MERCHANT:quickcart.au:7",
+        "MERCHANT:quickcart.au:8"
+      ],
+      "taxonomy_key": "MERCHANT"
+    },
+    {
+      "id": "MERCHANT:trusted-quiet.example.com",
+      "label": "trusted-quiet.example.com",
+      "node_ids": [
+        "store:trusted-quiet.example.com",
+        "MERCHANT:trusted-quiet.example.com:0",
+        "MERCHANT:trusted-quiet.example.com:1",
+        "MERCHANT:trusted-quiet.example.com:2",
+        "MERCHANT:trusted-quiet.example.com:3",
+        "MERCHANT:trusted-quiet.example.com:4",
+        "MERCHANT:trusted-quiet.example.com:5",
+        "MERCHANT:trusted-quiet.example.com:6",
+        "MERCHANT:trusted-quiet.example.com:7",
+        "MERCHANT:trusted-quiet.example.com:8"
+      ],
+      "taxonomy_key": "MERCHANT"
+    },
+    {
+      "id": "MERCHANT:bingeknitting.mx",
+      "label": "bingeknitting.mx",
+      "node_ids": [
+        "store:bingeknitting.mx",
+        "MERCHANT:bingeknitting.mx:0",
+        "MERCHANT:bingeknitting.mx:1",
+        "MERCHANT:bingeknitting.mx:2",
+        "MERCHANT:bingeknitting.mx:3",
+        "MERCHANT:bingeknitting.mx:4",
+        "MERCHANT:bingeknitting.mx:5",
+        "MERCHANT:bingeknitting.mx:6",
+        "MERCHANT:bingeknitting.mx:7",
+        "MERCHANT:bingeknitting.mx:8"
+      ],
+      "taxonomy_key": "MERCHANT"
+    }
+  ],
+  "metrics": {
+    "node_count": 103,
+    "edge_count": 260,
+    "cluster_count": 11
+  },
+  "layout_hint": {
+    "mode": "clustered",
+    "density": "dense"
+  },
+  "story_ref": {
+    "story_fixture_key": "trust-gap",
+    "story_path": [
+      "MERCHANT:dromedairy.us:0",
+      "MERCHANT:dromedairy.us:1",
+      "MERCHANT:dromedairy.us:3"
+    ]
+  }
+}

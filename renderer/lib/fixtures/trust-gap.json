@@ -1,0 +1,159 @@
+{
+  "renderer_contract_version": "1.0",
+  "store": "dromedairy.us",
+  "view_mode": "STORY",
+  "story_state": "STORY_FOUND",
+  "story_archetype": "TRUST_GAP",
+  "headline": "The storefront has a trust gap.",
+  "hook": "The product may be there, but the trust infrastructure is still thin.",
+  "graph_story": {
+    "nodes": [
+      {
+        "id": "weak_trust_layer",
+        "label": "Weak Trust Layer",
+        "source": "StoreDoctor",
+        "semantic_type": "WEAKNESS",
+        "confidence": 0.83,
+        "evidence_refs": [
+          "StoreDoctor.refund_policy",
+          "StoreDoctor.shipping_policy"
+        ],
+        "derived": false,
+        "derived_from": [],
+        "render": {
+          "group": "WEAKNESS",
+          "importance": 100.0,
+          "depth": 2,
+          "compact_label": "Weak Trust Layer",
+          "value_label": null,
+          "emphasis": "high"
+        }
+      },
+      {
+        "id": "weak_trust_layer:evidence:refund_policy",
+        "label": "No Refund Policy",
+        "source": "StoreDoctor",
+        "semantic_type": "OBSERVED",
+        "confidence": 1.0,
+        "evidence_refs": [
+          "StoreDoctor.refund_policy"
+        ],
+        "derived": false,
+        "derived_from": [],
+        "render": {
+          "group": "EVIDENCE",
+          "importance": 70.0,
+          "depth": 0,
+          "compact_label": "No Refund Policy",
+          "value_label": null,
+          "emphasis": "normal"
+        }
+      },
+      {
+        "id": "weak_trust_layer:evidence:shipping_policy",
+        "label": "No Shipping Policy",
+        "source": "StoreDoctor",
+        "semantic_type": "OBSERVED",
+        "confidence": 1.0,
+        "evidence_refs": [
+          "StoreDoctor.shipping_policy"
+        ],
+        "derived": false,
+        "derived_from": [],
+        "render": {
+          "group": "EVIDENCE",
+          "importance": 45.0,
+          "depth": 0,
+          "compact_label": "No Shipping Policy",
+          "value_label": null,
+          "emphasis": "normal"
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "e:weak_trust_layer:evidence:refund_policy:SUPPORTS:weak_trust_layer",
+        "from": "weak_trust_layer:evidence:refund_policy",
+        "relation": "SUPPORTS",
+        "to": "weak_trust_layer",
+        "confidence": 0.71,
+        "render": {
+          "importance": 100.0,
+          "animated": false,
+          "emphasis": "high"
+        }
+      },
+      {
+        "id": "e:weak_trust_layer:evidence:shipping_policy:SUPPORTS:weak_trust_layer",
+        "from": "weak_trust_layer:evidence:shipping_policy",
+        "relation": "SUPPORTS",
+        "to": "weak_trust_layer",
+        "confidence": 0.71,
+        "render": {
+          "importance": 100.0,
+          "animated": false,
+          "emphasis": "high"
+        }
+      }
+    ],
+    "story_path": [
+      "weak_trust_layer:evidence:refund_policy",
+      "weak_trust_layer:evidence:shipping_policy",
+      "weak_trust_layer"
+    ],
+    "story_beats": [
+      {
+        "order": 1,
+        "type": "EVIDENCE_REVEAL",
+        "node_ids": [
+          "weak_trust_layer:evidence:refund_policy",
+          "weak_trust_layer:evidence:shipping_policy"
+        ]
+      },
+      {
+        "order": 2,
+        "type": "INSIGHT_REVEAL",
+        "node_ids": [
+          "weak_trust_layer"
+        ]
+      }
+    ],
+    "clusters": [
+      {
+        "id": "trust",
+        "label": "Trust",
+        "node_ids": [
+          "weak_trust_layer",
+          "weak_trust_layer:evidence:refund_policy",
+          "weak_trust_layer:evidence:shipping_policy"
+        ]
+      }
+    ],
+    "layout_hint": {
+      "mode": "layered",
+      "direction": "LR",
+      "density": "compact"
+    }
+  },
+  "key_insight": "Weak Trust Layer",
+  "primary_pattern": null,
+  "secondary_patterns": [
+    {
+      "pattern_id": "WEAK_MESSAGE_LOW_MEDIA",
+      "confidence": 0.7
+    }
+  ],
+  "scores": {
+    "social": 52.0,
+    "graph_quality": 79.5,
+    "story_candidate": 58.76,
+    "novelty": 92.5,
+    "story_pattern_alignment": 0.0
+  },
+  "publishability": {
+    "label": "LOW_PRIORITY",
+    "code": "PUBLISHABLE_STORY",
+    "summary": "Story cleared every threshold and is ready to publish."
+  },
+  "story_fingerprint": "b99c772e7bf6f92d"
+}

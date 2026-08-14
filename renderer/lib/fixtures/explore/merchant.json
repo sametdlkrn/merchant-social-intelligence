@@ -1,0 +1,2178 @@
+{
+  "renderer_contract_version": "1.1",
+  "view_mode": "EXPLORE",
+  "graph_id": "explore:merchant:soulfireclothing.com",
+  "scope": {
+    "type": "merchant",
+    "id": "soulfireclothing.com",
+    "label": "soulfireclothing.com"
+  },
+  "nodes": [
+    {
+      "id": "store:soulfireclothing.com",
+      "label": "soulfireclothing.com",
+      "source": "StoreRadar",
+      "semantic_type": "CONTEXT",
+      "confidence": 1.0,
+      "cluster_id": "MERCHANT",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "STORE",
+        "importance": 95,
+        "emphasis": "high",
+        "compact_label": "soulfireclothing.com",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "product:0",
+      "label": "23 Gallery Images",
+      "source": "Blueprint",
+      "semantic_type": "OBSERVED",
+      "confidence": 0.9,
+      "cluster_id": "PRODUCT",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 70,
+        "emphasis": "normal",
+        "compact_label": "23 Gallery Images",
+        "value_label": "23",
+        "visual_only": false
+      }
+    },
+    {
+      "id": "product:1",
+      "label": "12 Benefits Listed",
+      "source": "Blueprint",
+      "semantic_type": "OBSERVED",
+      "confidence": 0.9,
+      "cluster_id": "PRODUCT",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 65,
+        "emphasis": "normal",
+        "compact_label": "12 Benefits Listed",
+        "value_label": "12",
+        "visual_only": false
+      }
+    },
+    {
+      "id": "product:2",
+      "label": "Product FAQ Present",
+      "source": "Blueprint",
+      "semantic_type": "OBSERVED",
+      "confidence": 0.9,
+      "cluster_id": "PRODUCT",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 55,
+        "emphasis": "normal",
+        "compact_label": "Product FAQ Present",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "product:3",
+      "label": "Video Present",
+      "source": "Blueprint",
+      "semantic_type": "OBSERVED",
+      "confidence": 0.9,
+      "cluster_id": "PRODUCT",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 50,
+        "emphasis": "normal",
+        "compact_label": "Video Present",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "product:4",
+      "label": "Size Guide Present",
+      "source": "Blueprint",
+      "semantic_type": "OBSERVED",
+      "confidence": 0.9,
+      "cluster_id": "PRODUCT",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 45,
+        "emphasis": "normal",
+        "compact_label": "Size Guide Present",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "product:5",
+      "label": "Zoomable Photos",
+      "source": "Blueprint",
+      "semantic_type": "OBSERVED",
+      "confidence": 0.9,
+      "cluster_id": "PRODUCT",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 42,
+        "emphasis": "normal",
+        "compact_label": "Zoomable Photos",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "product:6",
+      "label": "Material Details",
+      "source": "Blueprint",
+      "semantic_type": "OBSERVED",
+      "confidence": 0.9,
+      "cluster_id": "PRODUCT",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 40,
+        "emphasis": "normal",
+        "compact_label": "Material Details",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "product:hub",
+      "label": "Rich Product Content",
+      "source": "StoreDoctor",
+      "semantic_type": "STRENGTH",
+      "confidence": 0.85,
+      "cluster_id": "PRODUCT",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "STRENGTH",
+        "importance": 88,
+        "emphasis": "high",
+        "compact_label": "Rich Product Content",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "trust:0",
+      "label": "Refund Policy Present",
+      "source": "StoreDoctor",
+      "semantic_type": "OBSERVED",
+      "confidence": 0.9,
+      "cluster_id": "TRUST",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 60,
+        "emphasis": "normal",
+        "compact_label": "Refund Policy Present",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "trust:1",
+      "label": "Shipping Policy Present",
+      "source": "StoreDoctor",
+      "semantic_type": "OBSERVED",
+      "confidence": 0.9,
+      "cluster_id": "TRUST",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 58,
+        "emphasis": "normal",
+        "compact_label": "Shipping Policy Present",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "trust:2",
+      "label": "Privacy Policy Present",
+      "source": "StoreDoctor",
+      "semantic_type": "OBSERVED",
+      "confidence": 0.9,
+      "cluster_id": "TRUST",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 52,
+        "emphasis": "normal",
+        "compact_label": "Privacy Policy Present",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "trust:3",
+      "label": "Live Chat Present",
+      "source": "StoreDoctor",
+      "semantic_type": "OBSERVED",
+      "confidence": 0.9,
+      "cluster_id": "TRUST",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 48,
+        "emphasis": "normal",
+        "compact_label": "Live Chat Present",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "trust:4",
+      "label": "About Page Present",
+      "source": "StoreDoctor",
+      "semantic_type": "OBSERVED",
+      "confidence": 0.9,
+      "cluster_id": "TRUST",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 44,
+        "emphasis": "normal",
+        "compact_label": "About Page Present",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "trust:5",
+      "label": "Terms Page Present",
+      "source": "StoreDoctor",
+      "semantic_type": "OBSERVED",
+      "confidence": 0.9,
+      "cluster_id": "TRUST",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 40,
+        "emphasis": "normal",
+        "compact_label": "Terms Page Present",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "trust:6",
+      "label": "Contact Page Present",
+      "source": "StoreDoctor",
+      "semantic_type": "OBSERVED",
+      "confidence": 0.9,
+      "cluster_id": "TRUST",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 38,
+        "emphasis": "low",
+        "compact_label": "Contact Page Present",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "trust:hub",
+      "label": "Strong Trust Layer",
+      "source": "StoreDoctor",
+      "semantic_type": "STRENGTH",
+      "confidence": 0.85,
+      "cluster_id": "TRUST",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "STRENGTH",
+        "importance": 80,
+        "emphasis": "high",
+        "compact_label": "Strong Trust Layer",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "conversion:0",
+      "label": "Urgency Messaging",
+      "source": "StoreDoctor",
+      "semantic_type": "OBSERVED",
+      "confidence": 0.9,
+      "cluster_id": "CONVERSION",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 42,
+        "emphasis": "normal",
+        "compact_label": "Urgency Messaging",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "conversion:1",
+      "label": "Rating Widget Present",
+      "source": "StoreDoctor",
+      "semantic_type": "OBSERVED",
+      "confidence": 0.9,
+      "cluster_id": "CONVERSION",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 46,
+        "emphasis": "normal",
+        "compact_label": "Rating Widget Present",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "conversion:2",
+      "label": "Review App Installed",
+      "source": "StoreDoctor",
+      "semantic_type": "OBSERVED",
+      "confidence": 0.9,
+      "cluster_id": "CONVERSION",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 50,
+        "emphasis": "normal",
+        "compact_label": "Review App Installed",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "conversion:3",
+      "label": "Photo Reviews Enabled",
+      "source": "StoreDoctor",
+      "semantic_type": "OBSERVED",
+      "confidence": 0.9,
+      "cluster_id": "CONVERSION",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 40,
+        "emphasis": "normal",
+        "compact_label": "Photo Reviews Enabled",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "conversion:4",
+      "label": "Exit-Intent Offer",
+      "source": "StoreDoctor",
+      "semantic_type": "OBSERVED",
+      "confidence": 0.9,
+      "cluster_id": "CONVERSION",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 36,
+        "emphasis": "low",
+        "compact_label": "Exit-Intent Offer",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "conversion:5",
+      "label": "Cart Abandonment Flow",
+      "source": "StoreDoctor",
+      "semantic_type": "OBSERVED",
+      "confidence": 0.9,
+      "cluster_id": "CONVERSION",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 38,
+        "emphasis": "low",
+        "compact_label": "Cart Abandonment Flow",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "conversion:hub",
+      "label": "Healthy Conversion Signals",
+      "source": "StoreDoctor",
+      "semantic_type": "STRENGTH",
+      "confidence": 0.85,
+      "cluster_id": "CONVERSION",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "STRENGTH",
+        "importance": 66,
+        "emphasis": "normal",
+        "compact_label": "Healthy Conversion Sign…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "technology:0",
+      "label": "Viewport Meta Tag",
+      "source": "StoreDoctor",
+      "semantic_type": "OBSERVED",
+      "confidence": 0.9,
+      "cluster_id": "TECHNOLOGY",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 30,
+        "emphasis": "low",
+        "compact_label": "Viewport Meta Tag",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "technology:1",
+      "label": "SSL Certificate",
+      "source": "StoreDoctor",
+      "semantic_type": "OBSERVED",
+      "confidence": 0.9,
+      "cluster_id": "TECHNOLOGY",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 55,
+        "emphasis": "normal",
+        "compact_label": "SSL Certificate",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "technology:2",
+      "label": "Fast Theme Load",
+      "source": "StoreDoctor",
+      "semantic_type": "OBSERVED",
+      "confidence": 0.9,
+      "cluster_id": "TECHNOLOGY",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 35,
+        "emphasis": "low",
+        "compact_label": "Fast Theme Load",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "technology:3",
+      "label": "Structured Data Present",
+      "source": "StoreDoctor",
+      "semantic_type": "OBSERVED",
+      "confidence": 0.9,
+      "cluster_id": "TECHNOLOGY",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 32,
+        "emphasis": "low",
+        "compact_label": "Structured Data Present",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "technology:4",
+      "label": "Mobile Responsive",
+      "source": "StoreDoctor",
+      "semantic_type": "OBSERVED",
+      "confidence": 0.9,
+      "cluster_id": "TECHNOLOGY",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 34,
+        "emphasis": "low",
+        "compact_label": "Mobile Responsive",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "technology:hub",
+      "label": "Solid Technical Foundation",
+      "source": "StoreDoctor",
+      "semantic_type": "STRENGTH",
+      "confidence": 0.85,
+      "cluster_id": "TECHNOLOGY",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "STRENGTH",
+        "importance": 60,
+        "emphasis": "normal",
+        "compact_label": "Solid Technical Foundat…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "risk:0",
+      "label": "High Ad Spend Volatility",
+      "source": "StoreDoctor",
+      "semantic_type": "OBSERVED",
+      "confidence": 0.9,
+      "cluster_id": "RISK",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 38,
+        "emphasis": "low",
+        "compact_label": "High Ad Spend Volatility",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "risk:1",
+      "label": "Single Traffic Channel",
+      "source": "StoreDoctor",
+      "semantic_type": "OBSERVED",
+      "confidence": 0.9,
+      "cluster_id": "RISK",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 34,
+        "emphasis": "low",
+        "compact_label": "Single Traffic Channel",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "risk:2",
+      "label": "Low Repeat Purchase Rate",
+      "source": "StoreDoctor",
+      "semantic_type": "OBSERVED",
+      "confidence": 0.9,
+      "cluster_id": "RISK",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 36,
+        "emphasis": "low",
+        "compact_label": "Low Repeat Purchase Rate",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "risk:hub",
+      "label": "Traffic Concentration Risk",
+      "source": "StoreDoctor",
+      "semantic_type": "RISK",
+      "confidence": 0.85,
+      "cluster_id": "RISK",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "RISK",
+        "importance": 55,
+        "emphasis": "normal",
+        "compact_label": "Traffic Concentration R…",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "opportunity:0",
+      "label": "Untapped Email Capture",
+      "source": "StoreDoctor",
+      "semantic_type": "OBSERVED",
+      "confidence": 0.9,
+      "cluster_id": "OPPORTUNITY",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 36,
+        "emphasis": "low",
+        "compact_label": "Untapped Email Capture",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "opportunity:1",
+      "label": "No Loyalty Program",
+      "source": "StoreDoctor",
+      "semantic_type": "OBSERVED",
+      "confidence": 0.9,
+      "cluster_id": "OPPORTUNITY",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 32,
+        "emphasis": "low",
+        "compact_label": "No Loyalty Program",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "opportunity:2",
+      "label": "No Bundle Offers",
+      "source": "StoreDoctor",
+      "semantic_type": "OBSERVED",
+      "confidence": 0.9,
+      "cluster_id": "OPPORTUNITY",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 30,
+        "emphasis": "low",
+        "compact_label": "No Bundle Offers",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "opportunity:hub",
+      "label": "Retention Opportunity",
+      "source": "StoreDoctor",
+      "semantic_type": "OPPORTUNITY",
+      "confidence": 0.85,
+      "cluster_id": "OPPORTUNITY",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "OPPORTUNITY",
+        "importance": 58,
+        "emphasis": "normal",
+        "compact_label": "Retention Opportunity",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "recommendation:0",
+      "label": "Add Loyalty Program",
+      "source": "StoreDoctor",
+      "semantic_type": "OBSERVED",
+      "confidence": 0.9,
+      "cluster_id": "RECOMMENDATION",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 33,
+        "emphasis": "low",
+        "compact_label": "Add Loyalty Program",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "recommendation:1",
+      "label": "Add Bundle Offers",
+      "source": "StoreDoctor",
+      "semantic_type": "OBSERVED",
+      "confidence": 0.9,
+      "cluster_id": "RECOMMENDATION",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "EVIDENCE",
+        "importance": 31,
+        "emphasis": "low",
+        "compact_label": "Add Bundle Offers",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "recommendation:hub",
+      "label": "Launch Retention Program",
+      "source": "StoreDoctor",
+      "semantic_type": "RECOMMENDATION",
+      "confidence": 0.85,
+      "cluster_id": "RECOMMENDATION",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "RECOMMENDATION",
+        "importance": 52,
+        "emphasis": "normal",
+        "compact_label": "Launch Retention Program",
+        "value_label": null,
+        "visual_only": false
+      }
+    },
+    {
+      "id": "pattern:media_rich_product_page",
+      "label": "Media-Rich Product Page",
+      "source": "PatternDiscovery",
+      "semantic_type": "PATTERN",
+      "confidence": 0.82,
+      "cluster_id": "PATTERN",
+      "evidence_refs": [],
+      "derived": false,
+      "derived_from": [],
+      "merchant": "soulfireclothing.com",
+      "render": {
+        "group": "PATTERN",
+        "importance": 90,
+        "emphasis": "high",
+        "compact_label": "Media-Rich Product Page",
+        "value_label": null,
+        "visual_only": false
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e:PRODUCT:0",
+      "from": "product:0",
+      "relation": "SUPPORTS",
+      "to": "product:hub",
+      "confidence": 0.8,
+      "render": {
+        "importance": 70,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:PRODUCT:1",
+      "from": "product:1",
+      "relation": "SUPPORTS",
+      "to": "product:hub",
+      "confidence": 0.8,
+      "render": {
+        "importance": 70,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:PRODUCT:2",
+      "from": "product:2",
+      "relation": "SUPPORTS",
+      "to": "product:hub",
+      "confidence": 0.8,
+      "render": {
+        "importance": 70,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:PRODUCT:3",
+      "from": "product:3",
+      "relation": "SUPPORTS",
+      "to": "product:hub",
+      "confidence": 0.8,
+      "render": {
+        "importance": 70,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:PRODUCT:4",
+      "from": "product:4",
+      "relation": "SUPPORTS",
+      "to": "product:hub",
+      "confidence": 0.8,
+      "render": {
+        "importance": 70,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:PRODUCT:5",
+      "from": "product:5",
+      "relation": "SUPPORTS",
+      "to": "product:hub",
+      "confidence": 0.8,
+      "render": {
+        "importance": 70,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:PRODUCT:6",
+      "from": "product:6",
+      "relation": "SUPPORTS",
+      "to": "product:hub",
+      "confidence": 0.8,
+      "render": {
+        "importance": 70,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:store:PRODUCT",
+      "from": "store:soulfireclothing.com",
+      "relation": "HAS",
+      "to": "product:hub",
+      "confidence": 0.7,
+      "render": {
+        "importance": 40,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:TRUST:0",
+      "from": "trust:0",
+      "relation": "SUPPORTS",
+      "to": "trust:hub",
+      "confidence": 0.8,
+      "render": {
+        "importance": 70,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:TRUST:1",
+      "from": "trust:1",
+      "relation": "SUPPORTS",
+      "to": "trust:hub",
+      "confidence": 0.8,
+      "render": {
+        "importance": 70,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:TRUST:2",
+      "from": "trust:2",
+      "relation": "SUPPORTS",
+      "to": "trust:hub",
+      "confidence": 0.8,
+      "render": {
+        "importance": 70,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:TRUST:3",
+      "from": "trust:3",
+      "relation": "SUPPORTS",
+      "to": "trust:hub",
+      "confidence": 0.8,
+      "render": {
+        "importance": 70,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:TRUST:4",
+      "from": "trust:4",
+      "relation": "SUPPORTS",
+      "to": "trust:hub",
+      "confidence": 0.8,
+      "render": {
+        "importance": 70,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:TRUST:5",
+      "from": "trust:5",
+      "relation": "SUPPORTS",
+      "to": "trust:hub",
+      "confidence": 0.8,
+      "render": {
+        "importance": 70,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:TRUST:6",
+      "from": "trust:6",
+      "relation": "SUPPORTS",
+      "to": "trust:hub",
+      "confidence": 0.8,
+      "render": {
+        "importance": 70,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:store:TRUST",
+      "from": "store:soulfireclothing.com",
+      "relation": "HAS",
+      "to": "trust:hub",
+      "confidence": 0.7,
+      "render": {
+        "importance": 40,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:CONVERSION:0",
+      "from": "conversion:0",
+      "relation": "SUPPORTS",
+      "to": "conversion:hub",
+      "confidence": 0.8,
+      "render": {
+        "importance": 70,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:CONVERSION:1",
+      "from": "conversion:1",
+      "relation": "SUPPORTS",
+      "to": "conversion:hub",
+      "confidence": 0.8,
+      "render": {
+        "importance": 70,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:CONVERSION:2",
+      "from": "conversion:2",
+      "relation": "SUPPORTS",
+      "to": "conversion:hub",
+      "confidence": 0.8,
+      "render": {
+        "importance": 70,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:CONVERSION:3",
+      "from": "conversion:3",
+      "relation": "SUPPORTS",
+      "to": "conversion:hub",
+      "confidence": 0.8,
+      "render": {
+        "importance": 70,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:CONVERSION:4",
+      "from": "conversion:4",
+      "relation": "SUPPORTS",
+      "to": "conversion:hub",
+      "confidence": 0.8,
+      "render": {
+        "importance": 70,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:CONVERSION:5",
+      "from": "conversion:5",
+      "relation": "SUPPORTS",
+      "to": "conversion:hub",
+      "confidence": 0.8,
+      "render": {
+        "importance": 70,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:store:CONVERSION",
+      "from": "store:soulfireclothing.com",
+      "relation": "HAS",
+      "to": "conversion:hub",
+      "confidence": 0.7,
+      "render": {
+        "importance": 40,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:TECHNOLOGY:0",
+      "from": "technology:0",
+      "relation": "SUPPORTS",
+      "to": "technology:hub",
+      "confidence": 0.8,
+      "render": {
+        "importance": 70,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:TECHNOLOGY:1",
+      "from": "technology:1",
+      "relation": "SUPPORTS",
+      "to": "technology:hub",
+      "confidence": 0.8,
+      "render": {
+        "importance": 70,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:TECHNOLOGY:2",
+      "from": "technology:2",
+      "relation": "SUPPORTS",
+      "to": "technology:hub",
+      "confidence": 0.8,
+      "render": {
+        "importance": 70,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:TECHNOLOGY:3",
+      "from": "technology:3",
+      "relation": "SUPPORTS",
+      "to": "technology:hub",
+      "confidence": 0.8,
+      "render": {
+        "importance": 70,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:TECHNOLOGY:4",
+      "from": "technology:4",
+      "relation": "SUPPORTS",
+      "to": "technology:hub",
+      "confidence": 0.8,
+      "render": {
+        "importance": 70,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:store:TECHNOLOGY",
+      "from": "store:soulfireclothing.com",
+      "relation": "HAS",
+      "to": "technology:hub",
+      "confidence": 0.7,
+      "render": {
+        "importance": 40,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:RISK:0",
+      "from": "risk:0",
+      "relation": "SUPPORTS",
+      "to": "risk:hub",
+      "confidence": 0.8,
+      "render": {
+        "importance": 70,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:RISK:1",
+      "from": "risk:1",
+      "relation": "SUPPORTS",
+      "to": "risk:hub",
+      "confidence": 0.8,
+      "render": {
+        "importance": 70,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:RISK:2",
+      "from": "risk:2",
+      "relation": "SUPPORTS",
+      "to": "risk:hub",
+      "confidence": 0.8,
+      "render": {
+        "importance": 70,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:store:RISK",
+      "from": "store:soulfireclothing.com",
+      "relation": "HAS",
+      "to": "risk:hub",
+      "confidence": 0.7,
+      "render": {
+        "importance": 40,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:OPPORTUNITY:0",
+      "from": "opportunity:0",
+      "relation": "SUPPORTS",
+      "to": "opportunity:hub",
+      "confidence": 0.8,
+      "render": {
+        "importance": 70,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:OPPORTUNITY:1",
+      "from": "opportunity:1",
+      "relation": "SUPPORTS",
+      "to": "opportunity:hub",
+      "confidence": 0.8,
+      "render": {
+        "importance": 70,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:OPPORTUNITY:2",
+      "from": "opportunity:2",
+      "relation": "SUPPORTS",
+      "to": "opportunity:hub",
+      "confidence": 0.8,
+      "render": {
+        "importance": 70,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:store:OPPORTUNITY",
+      "from": "store:soulfireclothing.com",
+      "relation": "HAS",
+      "to": "opportunity:hub",
+      "confidence": 0.7,
+      "render": {
+        "importance": 40,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:RECOMMENDATION:0",
+      "from": "recommendation:0",
+      "relation": "SUPPORTS",
+      "to": "recommendation:hub",
+      "confidence": 0.8,
+      "render": {
+        "importance": 70,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:RECOMMENDATION:1",
+      "from": "recommendation:1",
+      "relation": "SUPPORTS",
+      "to": "recommendation:hub",
+      "confidence": 0.8,
+      "render": {
+        "importance": 70,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:store:RECOMMENDATION",
+      "from": "store:soulfireclothing.com",
+      "relation": "HAS",
+      "to": "recommendation:hub",
+      "confidence": 0.7,
+      "render": {
+        "importance": 40,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "e:product-hub-to-pattern",
+      "from": "product:hub",
+      "relation": "SUPPORTS",
+      "to": "pattern:media_rich_product_page",
+      "confidence": 0.88,
+      "render": {
+        "importance": 95,
+        "animated": true,
+        "emphasis": "high"
+      }
+    },
+    {
+      "id": "e:risk-to-pattern",
+      "from": "risk:hub",
+      "relation": "RELATED_TO",
+      "to": "pattern:media_rich_product_page",
+      "confidence": 0.4,
+      "render": {
+        "importance": 25,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "e:opportunity-to-trust",
+      "from": "opportunity:hub",
+      "relation": "RELATED_TO",
+      "to": "trust:hub",
+      "confidence": 0.4,
+      "render": {
+        "importance": 25,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "e:recommendation-to-opportunity",
+      "from": "recommendation:hub",
+      "relation": "RECOMMENDS",
+      "to": "opportunity:hub",
+      "confidence": 0.7,
+      "render": {
+        "importance": 60,
+        "animated": false,
+        "emphasis": "normal"
+      }
+    },
+    {
+      "id": "fill:44",
+      "from": "store:soulfireclothing.com",
+      "relation": "RELATED_TO",
+      "to": "product:5",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:45",
+      "from": "product:0",
+      "relation": "RELATED_TO",
+      "to": "product:6",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:46",
+      "from": "product:2",
+      "relation": "RELATED_TO",
+      "to": "trust:0",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:47",
+      "from": "product:3",
+      "relation": "RELATED_TO",
+      "to": "trust:1",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:48",
+      "from": "product:4",
+      "relation": "RELATED_TO",
+      "to": "trust:2",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:49",
+      "from": "product:5",
+      "relation": "RELATED_TO",
+      "to": "trust:3",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:50",
+      "from": "product:6",
+      "relation": "RELATED_TO",
+      "to": "trust:4",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:51",
+      "from": "product:hub",
+      "relation": "RELATED_TO",
+      "to": "trust:5",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:52",
+      "from": "trust:0",
+      "relation": "RELATED_TO",
+      "to": "trust:6",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:53",
+      "from": "trust:2",
+      "relation": "RELATED_TO",
+      "to": "conversion:0",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:54",
+      "from": "trust:3",
+      "relation": "RELATED_TO",
+      "to": "conversion:1",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:55",
+      "from": "trust:4",
+      "relation": "RELATED_TO",
+      "to": "conversion:2",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:56",
+      "from": "trust:5",
+      "relation": "RELATED_TO",
+      "to": "conversion:3",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:57",
+      "from": "trust:6",
+      "relation": "RELATED_TO",
+      "to": "conversion:4",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:58",
+      "from": "trust:hub",
+      "relation": "RELATED_TO",
+      "to": "conversion:5",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:59",
+      "from": "conversion:1",
+      "relation": "RELATED_TO",
+      "to": "technology:0",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:60",
+      "from": "conversion:2",
+      "relation": "RELATED_TO",
+      "to": "technology:1",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:61",
+      "from": "conversion:3",
+      "relation": "RELATED_TO",
+      "to": "technology:2",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:62",
+      "from": "conversion:4",
+      "relation": "RELATED_TO",
+      "to": "technology:3",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:63",
+      "from": "conversion:5",
+      "relation": "RELATED_TO",
+      "to": "technology:4",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:64",
+      "from": "conversion:hub",
+      "relation": "RELATED_TO",
+      "to": "technology:hub",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:65",
+      "from": "technology:0",
+      "relation": "RELATED_TO",
+      "to": "risk:0",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:66",
+      "from": "technology:1",
+      "relation": "RELATED_TO",
+      "to": "risk:1",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:67",
+      "from": "technology:2",
+      "relation": "RELATED_TO",
+      "to": "risk:2",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:68",
+      "from": "technology:3",
+      "relation": "RELATED_TO",
+      "to": "risk:hub",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:69",
+      "from": "technology:4",
+      "relation": "RELATED_TO",
+      "to": "opportunity:0",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:70",
+      "from": "technology:hub",
+      "relation": "RELATED_TO",
+      "to": "opportunity:1",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:71",
+      "from": "risk:0",
+      "relation": "RELATED_TO",
+      "to": "opportunity:2",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:72",
+      "from": "risk:1",
+      "relation": "RELATED_TO",
+      "to": "opportunity:hub",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:73",
+      "from": "risk:2",
+      "relation": "RELATED_TO",
+      "to": "recommendation:0",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:74",
+      "from": "risk:hub",
+      "relation": "RELATED_TO",
+      "to": "recommendation:1",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:75",
+      "from": "opportunity:0",
+      "relation": "RELATED_TO",
+      "to": "recommendation:hub",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:76",
+      "from": "opportunity:1",
+      "relation": "RELATED_TO",
+      "to": "pattern:media_rich_product_page",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:77",
+      "from": "opportunity:2",
+      "relation": "RELATED_TO",
+      "to": "store:soulfireclothing.com",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:78",
+      "from": "opportunity:hub",
+      "relation": "RELATED_TO",
+      "to": "product:0",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:79",
+      "from": "recommendation:0",
+      "relation": "RELATED_TO",
+      "to": "product:1",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:80",
+      "from": "recommendation:1",
+      "relation": "RELATED_TO",
+      "to": "product:2",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:81",
+      "from": "recommendation:hub",
+      "relation": "RELATED_TO",
+      "to": "product:3",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:82",
+      "from": "pattern:media_rich_product_page",
+      "relation": "RELATED_TO",
+      "to": "product:4",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:83",
+      "from": "store:soulfireclothing.com",
+      "relation": "RELATED_TO",
+      "to": "product:6",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:84",
+      "from": "product:1",
+      "relation": "RELATED_TO",
+      "to": "trust:0",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:85",
+      "from": "product:2",
+      "relation": "RELATED_TO",
+      "to": "trust:1",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:86",
+      "from": "product:3",
+      "relation": "RELATED_TO",
+      "to": "trust:2",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:87",
+      "from": "product:4",
+      "relation": "RELATED_TO",
+      "to": "trust:3",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:88",
+      "from": "product:5",
+      "relation": "RELATED_TO",
+      "to": "trust:4",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:89",
+      "from": "product:6",
+      "relation": "RELATED_TO",
+      "to": "trust:5",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:90",
+      "from": "product:hub",
+      "relation": "RELATED_TO",
+      "to": "trust:6",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:91",
+      "from": "trust:1",
+      "relation": "RELATED_TO",
+      "to": "conversion:0",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:92",
+      "from": "trust:2",
+      "relation": "RELATED_TO",
+      "to": "conversion:1",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:93",
+      "from": "trust:3",
+      "relation": "RELATED_TO",
+      "to": "conversion:2",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:94",
+      "from": "trust:4",
+      "relation": "RELATED_TO",
+      "to": "conversion:3",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:95",
+      "from": "trust:5",
+      "relation": "RELATED_TO",
+      "to": "conversion:4",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:96",
+      "from": "trust:6",
+      "relation": "RELATED_TO",
+      "to": "conversion:5",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:97",
+      "from": "trust:hub",
+      "relation": "RELATED_TO",
+      "to": "conversion:hub",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:98",
+      "from": "conversion:0",
+      "relation": "RELATED_TO",
+      "to": "technology:0",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    },
+    {
+      "id": "fill:99",
+      "from": "conversion:1",
+      "relation": "RELATED_TO",
+      "to": "technology:1",
+      "confidence": 0.5,
+      "render": {
+        "importance": 30,
+        "animated": false,
+        "emphasis": "low"
+      }
+    }
+  ],
+  "clusters": [
+    {
+      "id": "MERCHANT",
+      "label": "Merchant",
+      "node_ids": [
+        "store:soulfireclothing.com"
+      ],
+      "taxonomy_key": "MERCHANT"
+    },
+    {
+      "id": "PRODUCT",
+      "label": "Product",
+      "node_ids": [
+        "product:0",
+        "product:1",
+        "product:2",
+        "product:3",
+        "product:4",
+        "product:5",
+        "product:6",
+        "product:hub"
+      ],
+      "taxonomy_key": "PRODUCT"
+    },
+    {
+      "id": "TRUST",
+      "label": "Trust",
+      "node_ids": [
+        "trust:0",
+        "trust:1",
+        "trust:2",
+        "trust:3",
+        "trust:4",
+        "trust:5",
+        "trust:6",
+        "trust:hub"
+      ],
+      "taxonomy_key": "TRUST"
+    },
+    {
+      "id": "CONVERSION",
+      "label": "Conversion",
+      "node_ids": [
+        "conversion:0",
+        "conversion:1",
+        "conversion:2",
+        "conversion:3",
+        "conversion:4",
+        "conversion:5",
+        "conversion:hub"
+      ],
+      "taxonomy_key": "CONVERSION"
+    },
+    {
+      "id": "TECHNOLOGY",
+      "label": "Technology",
+      "node_ids": [
+        "technology:0",
+        "technology:1",
+        "technology:2",
+        "technology:3",
+        "technology:4",
+        "technology:hub"
+      ],
+      "taxonomy_key": "TECHNOLOGY"
+    },
+    {
+      "id": "RISK",
+      "label": "Risk",
+      "node_ids": [
+        "risk:0",
+        "risk:1",
+        "risk:2",
+        "risk:hub"
+      ],
+      "taxonomy_key": "RISK"
+    },
+    {
+      "id": "OPPORTUNITY",
+      "label": "Opportunity",
+      "node_ids": [
+        "opportunity:0",
+        "opportunity:1",
+        "opportunity:2",
+        "opportunity:hub"
+      ],
+      "taxonomy_key": "OPPORTUNITY"
+    },
+    {
+      "id": "RECOMMENDATION",
+      "label": "Recommendation",
+      "node_ids": [
+        "recommendation:0",
+        "recommendation:1",
+        "recommendation:hub"
+      ],
+      "taxonomy_key": "RECOMMENDATION"
+    },
+    {
+      "id": "PATTERN",
+      "label": "Pattern",
+      "node_ids": [
+        "pattern:media_rich_product_page"
+      ],
+      "taxonomy_key": "PATTERN"
+    }
+  ],
+  "metrics": {
+    "node_count": 42,
+    "edge_count": 100,
+    "cluster_count": 9
+  },
+  "layout_hint": {
+    "mode": "clustered",
+    "density": "normal"
+  },
+  "story_ref": {
+    "story_fixture_key": "pattern",
+    "story_path": [
+      "product:0",
+      "product:1",
+      "product:hub"
+    ]
+  }
+}

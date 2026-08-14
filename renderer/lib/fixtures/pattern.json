@@ -1,0 +1,135 @@
+{
+  "renderer_contract_version": "1.0",
+  "store": "soulfireclothing.com",
+  "view_mode": "STORY",
+  "story_state": "STORY_FOUND",
+  "story_archetype": "PATTERN",
+  "headline": "What content-rich product page looks like.",
+  "hook": "23 gallery images, 12 benefits and product page faq all point in the same direction.",
+  "graph_story": {
+    "nodes": [
+      {
+        "id": "derived:rich_product_content",
+        "label": "Rich Product Content",
+        "source": "PatternDiscovery",
+        "semantic_type": "DERIVED",
+        "confidence": 0.9,
+        "evidence_refs": [
+          "StoreDoctor.gallery_image_count",
+          "StoreDoctor.benefit_count",
+          "StoreDoctor.has_product_page_faq"
+        ],
+        "derived": true,
+        "derived_from": [
+          "gallery_image_count=23",
+          "benefit_count=12",
+          "has_product_page_faq=True"
+        ],
+        "render": {
+          "group": "EVIDENCE",
+          "importance": 80.0,
+          "depth": 1,
+          "compact_label": "Rich Product Content",
+          "value_label": "23",
+          "emphasis": "normal"
+        }
+      },
+      {
+        "id": "strong_product_page",
+        "label": "Strong Product Page",
+        "source": "StoreDoctor",
+        "semantic_type": "STRENGTH",
+        "confidence": 0.9,
+        "evidence_refs": [
+          "StoreDoctor.gallery_image_count",
+          "StoreDoctor.benefit_quality_score",
+          "StoreDoctor.benefit_count"
+        ],
+        "derived": false,
+        "derived_from": [],
+        "render": {
+          "group": "STRENGTH",
+          "importance": 100.0,
+          "depth": 2,
+          "compact_label": "Strong Product Page",
+          "value_label": "23",
+          "emphasis": "high"
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "e:derived:rich_product_content:SUPPORTS:strong_product_page",
+        "from": "derived:rich_product_content",
+        "relation": "SUPPORTS",
+        "to": "strong_product_page",
+        "confidence": 0.77,
+        "render": {
+          "importance": 100.0,
+          "animated": false,
+          "emphasis": "high"
+        }
+      }
+    ],
+    "story_path": [
+      "derived:rich_product_content",
+      "strong_product_page"
+    ],
+    "story_beats": [
+      {
+        "order": 1,
+        "type": "PATTERN_FORMATION",
+        "node_ids": [
+          "derived:rich_product_content"
+        ]
+      },
+      {
+        "order": 2,
+        "type": "INSIGHT_REVEAL",
+        "node_ids": [
+          "strong_product_page"
+        ]
+      }
+    ],
+    "clusters": [
+      {
+        "id": "product_media",
+        "label": "Product Media",
+        "node_ids": [
+          "derived:rich_product_content",
+          "strong_product_page"
+        ]
+      }
+    ],
+    "layout_hint": {
+      "mode": "layered",
+      "direction": "LR",
+      "density": "compact"
+    }
+  },
+  "key_insight": "Strong Product Page",
+  "primary_pattern": {
+    "pattern_id": "MEDIA_RICH_PRODUCT_PAGE",
+    "confidence": 0.9,
+    "alignment_score": 100.0
+  },
+  "secondary_patterns": [
+    {
+      "pattern_id": "FAQ_BENEFITS_MEDIA_COMBO",
+      "confidence": 0.85
+    }
+  ],
+  "scores": {
+    "social": 55.33,
+    "graph_quality": 88.33,
+    "story_candidate": 80.17,
+    "novelty": 100.0,
+    "story_pattern_alignment": 100.0
+  },
+  "publishability": {
+    "label": "LOW_PRIORITY",
+    "code": "PUBLISHABLE_STORY",
+    "summary": "Story cleared every threshold and is ready to publish."
+  },
+  "story_fingerprint": "8b49807d1c7894ed"
+}

@@ -1,0 +1,116 @@
+{
+  "renderer_contract_version": "1.0",
+  "store": "luxeboutique.uk",
+  "view_mode": "STORY",
+  "story_state": "STORY_FOUND",
+  "story_archetype": "CONTRAST",
+  "headline": "Strong product page. Weak trust layer.",
+  "hook": "The storefront looks polished, but the trust structure tells another story.",
+  "graph_story": {
+    "nodes": [
+      {
+        "id": "strong_product_page",
+        "label": "Strong Product Page",
+        "source": "StoreDoctor",
+        "semantic_type": "STRENGTH",
+        "confidence": 0.9,
+        "evidence_refs": [
+          "StoreDoctor.review_app",
+          "StoreDoctor.photo_reviews"
+        ],
+        "derived": false,
+        "derived_from": [],
+        "render": {
+          "group": "STRENGTH",
+          "importance": 85.0,
+          "depth": 2,
+          "compact_label": "Strong Product Page",
+          "value_label": null,
+          "emphasis": "high"
+        }
+      },
+      {
+        "id": "weak_trust_layer",
+        "label": "Weak Trust Layer",
+        "source": "StoreDoctor",
+        "semantic_type": "WEAKNESS",
+        "confidence": 0.83,
+        "evidence_refs": [
+          "StoreDoctor.refund_policy",
+          "StoreDoctor.shipping_policy"
+        ],
+        "derived": false,
+        "derived_from": [],
+        "render": {
+          "group": "WEAKNESS",
+          "importance": 100.0,
+          "depth": 2,
+          "compact_label": "Weak Trust Layer",
+          "value_label": null,
+          "emphasis": "high"
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "e:strong_product_page:CONTRASTS_WITH:weak_trust_layer",
+        "from": "strong_product_page",
+        "relation": "CONTRASTS_WITH",
+        "to": "weak_trust_layer",
+        "confidence": 0.75,
+        "render": {
+          "importance": 100.0,
+          "animated": false,
+          "emphasis": "high"
+        }
+      }
+    ],
+    "story_path": [
+      "strong_product_page",
+      "weak_trust_layer"
+    ],
+    "story_beats": [
+      {
+        "order": 1,
+        "type": "CONTRAST_REVEAL",
+        "node_ids": [
+          "strong_product_page",
+          "weak_trust_layer"
+        ]
+      },
+      {
+        "order": 2,
+        "type": "INSIGHT_REVEAL",
+        "node_ids": [
+          "weak_trust_layer"
+        ]
+      }
+    ],
+    "clusters": [],
+    "layout_hint": {
+      "mode": "clustered",
+      "direction": "LR",
+      "density": "compact"
+    }
+  },
+  "key_insight": "Weak Trust Layer",
+  "primary_pattern": {
+    "pattern_id": "STRONG_SOCIAL_PROOF_WEAK_CONTACT",
+    "confidence": 0.65,
+    "alignment_score": 46.0
+  },
+  "secondary_patterns": [],
+  "scores": {
+    "social": 72.71,
+    "graph_quality": 84.67,
+    "story_candidate": 75.18,
+    "novelty": 100.0,
+    "story_pattern_alignment": 46.0
+  },
+  "publishability": {
+    "label": "PUBLISHABLE",
+    "code": "PUBLISHABLE_STORY",
+    "summary": "Story cleared every threshold and is ready to publish."
+  },
+  "story_fingerprint": "b0e64bfad20a6338"
+}

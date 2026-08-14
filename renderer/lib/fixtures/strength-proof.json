@@ -1,0 +1,154 @@
+{
+  "renderer_contract_version": "1.0",
+  "store": "trusted-quiet.example.com",
+  "view_mode": "STORY",
+  "story_state": "STORY_FOUND",
+  "story_archetype": "STRENGTH_PROOF",
+  "headline": "What a strong trust layer looks like.",
+  "hook": "The signals line up: this is a genuine strength, not a fluke.",
+  "graph_story": {
+    "nodes": [
+      {
+        "id": "strong_trust_layer",
+        "label": "Strong Trust Layer",
+        "source": "StoreDoctor",
+        "semantic_type": "STRENGTH",
+        "confidence": 0.9,
+        "evidence_refs": [
+          "StoreDoctor.refund_policy",
+          "StoreDoctor.shipping_policy"
+        ],
+        "derived": false,
+        "derived_from": [],
+        "render": {
+          "group": "STRENGTH",
+          "importance": 100.0,
+          "depth": 2,
+          "compact_label": "Strong Trust Layer",
+          "value_label": null,
+          "emphasis": "high"
+        }
+      },
+      {
+        "id": "strong_trust_layer:evidence:refund_policy",
+        "label": "Refund Policy",
+        "source": "StoreDoctor",
+        "semantic_type": "OBSERVED",
+        "confidence": 1.0,
+        "evidence_refs": [
+          "StoreDoctor.refund_policy"
+        ],
+        "derived": false,
+        "derived_from": [],
+        "render": {
+          "group": "EVIDENCE",
+          "importance": 70.0,
+          "depth": 0,
+          "compact_label": "Refund Policy",
+          "value_label": null,
+          "emphasis": "normal"
+        }
+      },
+      {
+        "id": "strong_trust_layer:evidence:shipping_policy",
+        "label": "Shipping Policy",
+        "source": "StoreDoctor",
+        "semantic_type": "OBSERVED",
+        "confidence": 1.0,
+        "evidence_refs": [
+          "StoreDoctor.shipping_policy"
+        ],
+        "derived": false,
+        "derived_from": [],
+        "render": {
+          "group": "EVIDENCE",
+          "importance": 45.0,
+          "depth": 0,
+          "compact_label": "Shipping Policy",
+          "value_label": null,
+          "emphasis": "normal"
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "e:strong_trust_layer:evidence:refund_policy:SUPPORTS:strong_trust_layer",
+        "from": "strong_trust_layer:evidence:refund_policy",
+        "relation": "SUPPORTS",
+        "to": "strong_trust_layer",
+        "confidence": 0.77,
+        "render": {
+          "importance": 100.0,
+          "animated": false,
+          "emphasis": "high"
+        }
+      },
+      {
+        "id": "e:strong_trust_layer:evidence:shipping_policy:SUPPORTS:strong_trust_layer",
+        "from": "strong_trust_layer:evidence:shipping_policy",
+        "relation": "SUPPORTS",
+        "to": "strong_trust_layer",
+        "confidence": 0.77,
+        "render": {
+          "importance": 100.0,
+          "animated": false,
+          "emphasis": "high"
+        }
+      }
+    ],
+    "story_path": [
+      "strong_trust_layer:evidence:refund_policy",
+      "strong_trust_layer:evidence:shipping_policy",
+      "strong_trust_layer"
+    ],
+    "story_beats": [
+      {
+        "order": 1,
+        "type": "EVIDENCE_REVEAL",
+        "node_ids": [
+          "strong_trust_layer:evidence:refund_policy",
+          "strong_trust_layer:evidence:shipping_policy"
+        ]
+      },
+      {
+        "order": 2,
+        "type": "INSIGHT_REVEAL",
+        "node_ids": [
+          "strong_trust_layer"
+        ]
+      }
+    ],
+    "clusters": [
+      {
+        "id": "trust",
+        "label": "Trust",
+        "node_ids": [
+          "strong_trust_layer",
+          "strong_trust_layer:evidence:refund_policy",
+          "strong_trust_layer:evidence:shipping_policy"
+        ]
+      }
+    ],
+    "layout_hint": {
+      "mode": "layered",
+      "direction": "LR",
+      "density": "compact"
+    }
+  },
+  "key_insight": "Strong Trust Layer",
+  "primary_pattern": null,
+  "secondary_patterns": [],
+  "scores": {
+    "social": 42.44,
+    "graph_quality": 79.5,
+    "story_candidate": 58.76,
+    "novelty": 92.5,
+    "story_pattern_alignment": 0.0
+  },
+  "publishability": {
+    "label": "SKIP",
+    "code": "STRONG_STORY_LOW_SOCIAL_SCORE",
+    "summary": "Strong story candidate, but total social score is below publishable threshold."
+  },
+  "story_fingerprint": "026717f017e7ff3e"
+}

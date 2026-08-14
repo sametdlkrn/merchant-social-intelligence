@@ -1,0 +1,21 @@
+# Publishability classification thresholds — heuristic, editable without
+# code changes. Ranges are inclusive of their lower bound, exclusive of the
+# next band's lower bound. `score` is the store's social_score (0-100).
+bands:
+  - max_score: 49
+    label: SKIP
+  - max_score: 64
+    label: LOW_PRIORITY
+  - max_score: 79
+    label: PUBLISHABLE
+  - max_score: 100
+    label: HIGH_PRIORITY
+
+# V4 Publishability V2 (spec section 21) -- minimum requirements a story
+# must clear on TOP OF the social_score bands above. All are heuristic,
+# editable without code changes.
+v2_thresholds:
+  min_graph_quality_score: 60
+  min_evidence_strength: 40
+  min_story_candidate_score: 45
+  min_novelty_score: 25

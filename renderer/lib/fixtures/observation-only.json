@@ -1,0 +1,42 @@
+{
+  "renderer_contract_version": "1.0",
+  "store": "storefrontnorth.ca",
+  "view_mode": "STORY",
+  "story_state": "OBSERVATION_ONLY",
+  "story_archetype": null,
+  "headline": null,
+  "hook": null,
+  "graph_story": {
+    "nodes": [],
+    "edges": [],
+    "story_path": [],
+    "story_beats": [],
+    "clusters": [],
+    "layout_hint": {
+      "mode": "layered",
+      "direction": "LR",
+      "density": "compact"
+    }
+  },
+  "key_insight": null,
+  "primary_pattern": null,
+  "secondary_patterns": [
+    {
+      "pattern_id": "HIGH_TECH_STACK_UX_RISK",
+      "confidence": 0.6
+    }
+  ],
+  "scores": {
+    "social": 20.87,
+    "graph_quality": 0.0,
+    "story_candidate": 0.0,
+    "novelty": 0.0,
+    "story_pattern_alignment": 0.0
+  },
+  "publishability": {
+    "label": "SKIP",
+    "code": "OBSERVATION_ONLY",
+    "summary": "Only plain observations were found -- no diagnosis, strength, or weakness to build a story from yet."
+  },
+  "story_fingerprint": ""
+}

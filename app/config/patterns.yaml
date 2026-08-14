@@ -1,0 +1,116 @@
+# Rule-based pattern definitions.
+#
+# Each pattern is evaluated against a NormalizedStore by
+# app/scoring/pattern_engine.py. `conditions` are simple field-path
+# comparisons (see PatternEngine._evaluate_condition for the mini-DSL).
+# Keep conditions declarative here rather than hard-coding them in Python,
+# so new patterns can be added without touching business logic.
+
+patterns:
+  - id: LOW_PRODUCT_HIGH_ADS
+    title: "Tiny catalog, aggressive ads"
+    description: >
+      A store with very few products is running a disproportionately large
+      number of active ads.
+    conditions:
+      - field: radar.product_count
+        op: lte
+        value: 10
+      - field: radar.ads_active
+        op: eq
+        value: true
+      - field: radar.ads_count
+        op: gte
+        value: 20
+    confidence: 0.75
+    social_relevance: 0.9
+
+  - id: STRONG_REVIEWS_WEAK_TRUST
+    title: "Strong reviews, weak trust layer"
+    description: >
+      The store shows strong review/social-proof signals but is missing
+      core trust-page signals (refund policy, contact, FAQ).
+    conditions:
+      - field: doctor.signal.review_app
+        op: eq
+        value: true
+      - field: doctor.signal.refund_policy
+        op: eq
+        value: false
+      - field: doctor.signal.contact_page
+        op: eq
+        value: false
+    confidence: 0.7
+    social_relevance: 0.85
+
+  - id: HIGH_APP_COUNT_HIGH_SCRIPT_COUNT
+    title: "App-heavy, script-heavy storefront"
+    description: >
+      The store installs a large number of apps and carries a high script
+      count, a common signature of a heavily customized/optimized funnel.
+    conditions:
+      - field: radar.apps_count
+        op: gte
+        value: 15
+      - field: doctor.signal.scripts_count
+        op: gte
+        value: 20
+    confidence: 0.6
+    social_relevance: 0.6
+
+  - id: SMALL_CATALOG_STRONG_AD_ACTIVITY
+    title: "Small catalog, strong ad activity"
+    description: >
+      Very small product catalog paired with confirmed, currently-running
+      ad activity.
+    conditions:
+      - field: radar.product_count
+        op: lte
+        value: 5
+      - field: radar.ads_active
+        op: eq
+        value: true
+    confidence: 0.65
+    social_relevance: 0.8
+
+  - id: STRONG_PRODUCT_PAGE_WEAK_CONTACT_LAYER
+    title: "Strong product page, weak contact layer"
+    description: >
+      Product page signals (video, urgency, benefits) are strong, but
+      contact/conversion signals (contact page, live chat, email) are weak.
+    conditions:
+      - field: doctor.signal.video
+        op: eq
+        value: true
+      - field: doctor.signal.benefits
+        op: eq
+        value: true
+      - field: doctor.signal.contact_page
+        op: eq
+        value: false
+      - field: doctor.signal.live_chat
+        op: eq
+        value: false
+    confidence: 0.7
+    social_relevance: 0.75
+
+  - id: HIGH_TRUST_LOW_SOCIAL_PRESENCE
+    title: "High trust, low social presence"
+    description: >
+      Strong policy/trust signals are all in place, but the store has few
+      or no linked social accounts.
+    conditions:
+      - field: doctor.signal.refund_policy
+        op: eq
+        value: true
+      - field: doctor.signal.privacy_policy
+        op: eq
+        value: true
+      - field: doctor.signal.terms
+        op: eq
+        value: true
+      - field: radar.social_platforms_count
+        op: lte
+        value: 1
+    confidence: 0.6
+    social_relevance: 0.65

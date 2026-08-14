@@ -1,0 +1,26 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.pytest-*/
+pytest-cache-files-*/
+.venv/
+venv/
+*.egg-info/
+
+# Node / Next renderer
+node_modules/
+renderer/node_modules/
+renderer/.next/
+renderer/out/
+renderer/playwright-report/
+renderer/test-results/
+
+# Generated local outputs
+exports/
+data/story_history.json
+
+# Local capture/build artifacts
+*.mp4
+*.mov
+*.webm

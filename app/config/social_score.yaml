@@ -1,0 +1,15 @@
+# Social score weights — V3.
+#
+# social_score = sum(component_value_0_100 * weight) for each component below.
+# Weights must sum to 1.0. This scoring model is a HEURISTIC, not a
+# scientific/statistical model — see app/scoring/social_score.py.
+weights:
+  data_completeness: 0.08
+  evidence_strength: 0.15
+  semantic_edge_quality: 0.15
+  key_insight_strength: 0.17
+  contrast_strength: 0.15
+  story_tension: 0.10
+  pattern_strength: 0.08
+  novelty: 0.05
+  social_relevance: 0.07

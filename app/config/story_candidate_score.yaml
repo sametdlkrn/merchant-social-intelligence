@@ -1,0 +1,25 @@
+# Story Candidate Score weights (V4 spec section 5). Weights must sum to
+# ~1.0. This is a HEURISTIC ranking signal for picking the single best
+# story candidate out of several generated ones -- see
+# app/scoring/story_candidate_score.py.
+weights:
+  semantic_quality: 0.20
+  evidence_strength: 0.20
+  contrast_strength: 0.15
+  novelty: 0.15
+  pattern_strength: 0.10
+  social_readability: 0.10
+  visual_graph_quality: 0.10
+
+# Duplicate-story penalty (V4 spec section 8), subtracted from the final
+# 0-100 story_candidate_score after weighting.
+duplicate_penalty:
+  exact_duplicate: 30
+  high_similarity: 20
+  moderate_similarity: 10
+
+# Archetype diversity penalty (V4 spec section 10).
+diversity:
+  lookback: 10
+  overrepresented_threshold: 4  # same archetype appearing >= this many times in the lookback window
+  penalty: 15
